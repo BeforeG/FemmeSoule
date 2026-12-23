@@ -1,0 +1,23 @@
+{
+  "name": "femmesoule-desktop",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Femme Soule - desktop pet",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/pass1.test.js tests/pass2.test.js",
+    "capture:m6": "electron tests/capture-m6.cjs",
+    "preview": "node ../tools/packaging/nightshift.cjs",
+    "preview:desktop": "node ../tools/packaging/nightshift.cjs --sync-desktop",
+    "test:desktop": "electron tests/desktop.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "resedit": "^3.1.1"
+  },
+  "dependencies": {
+    "koffi": "^2.16.4"
+  },
+  "productName": "Femme Soule"
+}

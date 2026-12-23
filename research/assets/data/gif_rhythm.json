@@ -1,0 +1,9792 @@
+{
+ "items": [
+  {
+   "file": "Darling_Cheers.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 7,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 12,
+     "dur_ms": 80,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 13,
+     "end": 15,
+     "dur_ms": 130,
+     "t_start_ms": 540
+    },
+    {
+     "key": 6,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    }
+   ],
+   "key_diffs": [
+    6.38,
+    6.93,
+    9.0,
+    8.55,
+    4.62,
+    5.45
+   ],
+   "loop_mad_first_last_frame": 12.653,
+   "loop_mad_lastkey_firstkey": 12.65,
+   "consec_mad": [
+    0.0,
+    0.0,
+    6.38,
+    0.0,
+    0.0,
+    6.93,
+    0.0,
+    0.0,
+    9.0,
+    0.0,
+    8.55,
+    0.0,
+    4.62,
+    0.0,
+    0.0,
+    5.45,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Choice_No.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 32,
+   "total_ms": 1330,
+   "eff_fps": 24.06,
+   "n_keys": 10,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 12,
+     "dur_ms": 160,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 13,
+     "end": 15,
+     "dur_ms": 130,
+     "t_start_ms": 540
+    },
+    {
+     "key": 5,
+     "start": 16,
+     "end": 18,
+     "dur_ms": 120,
+     "t_start_ms": 670
+    },
+    {
+     "key": 6,
+     "start": 19,
+     "end": 22,
+     "dur_ms": 170,
+     "t_start_ms": 790
+    },
+    {
+     "key": 7,
+     "start": 23,
+     "end": 25,
+     "dur_ms": 120,
+     "t_start_ms": 960
+    },
+    {
+     "key": 8,
+     "start": 26,
+     "end": 28,
+     "dur_ms": 130,
+     "t_start_ms": 1080
+    },
+    {
+     "key": 9,
+     "start": 29,
+     "end": 31,
+     "dur_ms": 120,
+     "t_start_ms": 1210
+    }
+   ],
+   "key_diffs": [
+    16.47,
+    8.94,
+    5.81,
+    15.8,
+    10.06,
+    5.87,
+    16.47,
+    8.94,
+    5.81
+   ],
+   "loop_mad_first_last_frame": 16.676,
+   "loop_mad_lastkey_firstkey": 16.68,
+   "consec_mad": [
+    0.0,
+    0.0,
+    16.47,
+    0.0,
+    0.0,
+    8.94,
+    0.0,
+    0.0,
+    5.81,
+    0.0,
+    0.0,
+    0.0,
+    15.8,
+    0.0,
+    0.0,
+    10.06,
+    0.0,
+    0.0,
+    5.87,
+    0.0,
+    0.0,
+    0.0,
+    16.47,
+    0.0,
+    0.0,
+    8.94,
+    0.0,
+    0.0,
+    5.81,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Choice_Standby.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 5,
+     "dur_ms": 250,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 6,
+     "end": 11,
+     "dur_ms": 250,
+     "t_start_ms": 250
+    },
+    {
+     "key": 2,
+     "start": 12,
+     "end": 17,
+     "dur_ms": 250,
+     "t_start_ms": 500
+    },
+    {
+     "key": 3,
+     "start": 18,
+     "end": 23,
+     "dur_ms": 250,
+     "t_start_ms": 750
+    }
+   ],
+   "key_diffs": [
+    2.6,
+    3.11,
+    2.47
+   ],
+   "loop_mad_first_last_frame": 3.506,
+   "loop_mad_lastkey_firstkey": 3.51,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.11,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.47,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Choice_Yes.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 15,
+   "total_ms": 620,
+   "eff_fps": 24.19,
+   "n_keys": 5,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 9,
+     "dur_ms": 90,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 10,
+     "end": 14,
+     "dur_ms": 200,
+     "t_start_ms": 420
+    }
+   ],
+   "key_diffs": [
+    6.22,
+    8.11,
+    15.99,
+    3.6
+   ],
+   "loop_mad_first_last_frame": 18.014,
+   "loop_mad_lastkey_firstkey": 18.01,
+   "consec_mad": [
+    0.0,
+    0.0,
+    6.22,
+    0.0,
+    0.0,
+    8.11,
+    0.0,
+    15.99,
+    0.0,
+    3.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_CoughBlood.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 69,
+   "total_ms": 2870,
+   "eff_fps": 24.04,
+   "n_keys": 12,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 2,
+     "dur_ms": 50,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 3,
+     "end": 4,
+     "dur_ms": 80,
+     "t_start_ms": 130
+    },
+    {
+     "key": 3,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 4,
+     "start": 8,
+     "end": 13,
+     "dur_ms": 250,
+     "t_start_ms": 330
+    },
+    {
+     "key": 5,
+     "start": 14,
+     "end": 27,
+     "dur_ms": 590,
+     "t_start_ms": 580
+    },
+    {
+     "key": 6,
+     "start": 28,
+     "end": 31,
+     "dur_ms": 160,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 7,
+     "start": 32,
+     "end": 35,
+     "dur_ms": 170,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 8,
+     "start": 36,
+     "end": 40,
+     "dur_ms": 210,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 9,
+     "start": 41,
+     "end": 45,
+     "dur_ms": 210,
+     "t_start_ms": 1710
+    },
+    {
+     "key": 10,
+     "start": 46,
+     "end": 49,
+     "dur_ms": 160,
+     "t_start_ms": 1920
+    },
+    {
+     "key": 11,
+     "start": 50,
+     "end": 68,
+     "dur_ms": 790,
+     "t_start_ms": 2080
+    }
+   ],
+   "key_diffs": [
+    14.11,
+    36.44,
+    17.21,
+    2.4,
+    246.69,
+    110.63,
+    17.82,
+    71.28,
+    62.47,
+    73.06,
+    16.16
+   ],
+   "loop_mad_first_last_frame": 51.714,
+   "loop_mad_lastkey_firstkey": 51.71,
+   "consec_mad": [
+    0.0,
+    14.11,
+    36.44,
+    0.0,
+    17.21,
+    0.0,
+    0.0,
+    2.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    246.69,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    110.63,
+    0.0,
+    0.0,
+    0.0,
+    17.82,
+    0.0,
+    0.0,
+    0.0,
+    71.28,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    62.47,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    73.06,
+    0.0,
+    0.0,
+    0.0,
+    16.16,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Drink.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 30,
+   "total_ms": 1250,
+   "eff_fps": 24.0,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 11,
+     "dur_ms": 170,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 29,
+     "dur_ms": 370,
+     "t_start_ms": 880
+    }
+   ],
+   "key_diffs": [
+    2.99,
+    4.13,
+    4.32,
+    2.48,
+    4.66,
+    4.55,
+    3.62
+   ],
+   "loop_mad_first_last_frame": 5.438,
+   "loop_mad_lastkey_firstkey": 5.44,
+   "consec_mad": [
+    0.0,
+    2.99,
+    0.0,
+    0.0,
+    4.13,
+    0.0,
+    0.0,
+    4.32,
+    0.0,
+    0.0,
+    0.0,
+    2.48,
+    0.0,
+    0.0,
+    4.66,
+    0.0,
+    0.0,
+    4.55,
+    0.0,
+    0.0,
+    3.62,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Standby.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 5,
+     "dur_ms": 250,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 6,
+     "end": 11,
+     "dur_ms": 250,
+     "t_start_ms": 250
+    },
+    {
+     "key": 2,
+     "start": 12,
+     "end": 17,
+     "dur_ms": 250,
+     "t_start_ms": 500
+    },
+    {
+     "key": 3,
+     "start": 18,
+     "end": 23,
+     "dur_ms": 250,
+     "t_start_ms": 750
+    }
+   ],
+   "key_diffs": [
+    2.22,
+    2.2,
+    2.09
+   ],
+   "loop_mad_first_last_frame": 2.592,
+   "loop_mad_lastkey_firstkey": 2.59,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.22,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.09,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_Bell.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 30,
+   "total_ms": 1250,
+   "eff_fps": 24.0,
+   "n_keys": 7,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 4,
+     "dur_ms": 80,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 8,
+     "dur_ms": 50,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 5,
+     "start": 11,
+     "end": 12,
+     "dur_ms": 80,
+     "t_start_ms": 460
+    },
+    {
+     "key": 6,
+     "start": 13,
+     "end": 29,
+     "dur_ms": 710,
+     "t_start_ms": 540
+    }
+   ],
+   "key_diffs": [
+    19.41,
+    20.35,
+    33.7,
+    16.45,
+    21.08,
+    10.87
+   ],
+   "loop_mad_first_last_frame": 11.967,
+   "loop_mad_lastkey_firstkey": 11.97,
+   "consec_mad": [
+    0.0,
+    0.0,
+    19.41,
+    0.0,
+    20.35,
+    0.0,
+    0.0,
+    33.7,
+    16.45,
+    0.0,
+    21.08,
+    0.0,
+    10.87,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_CoinToss.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 37,
+   "total_ms": 1540,
+   "eff_fps": 24.03,
+   "n_keys": 13,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 3,
+     "dur_ms": 170,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 4,
+     "end": 6,
+     "dur_ms": 120,
+     "t_start_ms": 170
+    },
+    {
+     "key": 2,
+     "start": 7,
+     "end": 7,
+     "dur_ms": 40,
+     "t_start_ms": 290
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 8,
+     "dur_ms": 50,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 5,
+     "start": 11,
+     "end": 14,
+     "dur_ms": 170,
+     "t_start_ms": 460
+    },
+    {
+     "key": 6,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 7,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 8,
+     "start": 21,
+     "end": 22,
+     "dur_ms": 80,
+     "t_start_ms": 880
+    },
+    {
+     "key": 9,
+     "start": 23,
+     "end": 24,
+     "dur_ms": 80,
+     "t_start_ms": 960
+    },
+    {
+     "key": 10,
+     "start": 25,
+     "end": 25,
+     "dur_ms": 40,
+     "t_start_ms": 1040
+    },
+    {
+     "key": 11,
+     "start": 26,
+     "end": 28,
+     "dur_ms": 130,
+     "t_start_ms": 1080
+    },
+    {
+     "key": 12,
+     "start": 29,
+     "end": 36,
+     "dur_ms": 330,
+     "t_start_ms": 1210
+    }
+   ],
+   "key_diffs": [
+    4.22,
+    8.32,
+    12.69,
+    6.63,
+    5.54,
+    8.46,
+    10.71,
+    12.25,
+    20.44,
+    38.96,
+    33.22,
+    5.77
+   ],
+   "loop_mad_first_last_frame": 8.982,
+   "loop_mad_lastkey_firstkey": 8.98,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    4.22,
+    0.0,
+    0.0,
+    8.32,
+    12.69,
+    6.63,
+    0.0,
+    5.54,
+    0.0,
+    0.0,
+    0.0,
+    8.46,
+    0.0,
+    0.0,
+    10.71,
+    0.0,
+    0.0,
+    12.25,
+    0.0,
+    20.44,
+    0.0,
+    38.96,
+    33.22,
+    0.0,
+    0.0,
+    5.77,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_Doping.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 33,
+   "total_ms": 1370,
+   "eff_fps": 24.09,
+   "n_keys": 11,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 10,
+     "dur_ms": 460,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 11,
+     "end": 11,
+     "dur_ms": 40,
+     "t_start_ms": 460
+    },
+    {
+     "key": 2,
+     "start": 12,
+     "end": 13,
+     "dur_ms": 80,
+     "t_start_ms": 500
+    },
+    {
+     "key": 3,
+     "start": 14,
+     "end": 14,
+     "dur_ms": 50,
+     "t_start_ms": 580
+    },
+    {
+     "key": 4,
+     "start": 15,
+     "end": 16,
+     "dur_ms": 80,
+     "t_start_ms": 630
+    },
+    {
+     "key": 5,
+     "start": 17,
+     "end": 20,
+     "dur_ms": 170,
+     "t_start_ms": 710
+    },
+    {
+     "key": 6,
+     "start": 21,
+     "end": 25,
+     "dur_ms": 200,
+     "t_start_ms": 880
+    },
+    {
+     "key": 7,
+     "start": 26,
+     "end": 27,
+     "dur_ms": 90,
+     "t_start_ms": 1080
+    },
+    {
+     "key": 8,
+     "start": 28,
+     "end": 30,
+     "dur_ms": 120,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 9,
+     "start": 31,
+     "end": 31,
+     "dur_ms": 40,
+     "t_start_ms": 1290
+    },
+    {
+     "key": 10,
+     "start": 32,
+     "end": 32,
+     "dur_ms": 40,
+     "t_start_ms": 1330
+    }
+   ],
+   "key_diffs": [
+    6.68,
+    8.79,
+    19.08,
+    16.05,
+    31.49,
+    14.45,
+    19.57,
+    13.52,
+    33.62,
+    21.35
+   ],
+   "loop_mad_first_last_frame": 20.802,
+   "loop_mad_lastkey_firstkey": 20.8,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    6.68,
+    8.79,
+    0.0,
+    19.08,
+    16.05,
+    0.0,
+    31.49,
+    0.0,
+    0.0,
+    0.0,
+    14.45,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    19.57,
+    0.0,
+    13.52,
+    0.0,
+    0.0,
+    33.62,
+    21.35
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_Hammer.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 40,
+   "total_ms": 1680,
+   "eff_fps": 23.81,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 5,
+     "dur_ms": 250,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 2,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 3,
+     "start": 11,
+     "end": 11,
+     "dur_ms": 40,
+     "t_start_ms": 460
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 26,
+     "dur_ms": 630,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 27,
+     "end": 27,
+     "dur_ms": 40,
+     "t_start_ms": 1130
+    },
+    {
+     "key": 6,
+     "start": 28,
+     "end": 28,
+     "dur_ms": 40,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 7,
+     "start": 29,
+     "end": 39,
+     "dur_ms": 470,
+     "t_start_ms": 1210
+    }
+   ],
+   "key_diffs": [
+    11.52,
+    10.23,
+    27.47,
+    9.75,
+    13.43,
+    22.51,
+    9.09
+   ],
+   "loop_mad_first_last_frame": 17.188,
+   "loop_mad_lastkey_firstkey": 17.19,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    11.52,
+    0.0,
+    0.0,
+    10.23,
+    0.0,
+    27.47,
+    9.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    13.43,
+    22.51,
+    9.09,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_IcePick.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 47,
+   "total_ms": 1960,
+   "eff_fps": 23.98,
+   "n_keys": 11,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 3,
+     "dur_ms": 170,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 4,
+     "end": 6,
+     "dur_ms": 120,
+     "t_start_ms": 170
+    },
+    {
+     "key": 2,
+     "start": 7,
+     "end": 8,
+     "dur_ms": 90,
+     "t_start_ms": 290
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 14,
+     "end": 16,
+     "dur_ms": 130,
+     "t_start_ms": 580
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 19,
+     "dur_ms": 120,
+     "t_start_ms": 710
+    },
+    {
+     "key": 7,
+     "start": 20,
+     "end": 20,
+     "dur_ms": 50,
+     "t_start_ms": 830
+    },
+    {
+     "key": 8,
+     "start": 21,
+     "end": 22,
+     "dur_ms": 80,
+     "t_start_ms": 880
+    },
+    {
+     "key": 9,
+     "start": 23,
+     "end": 23,
+     "dur_ms": 40,
+     "t_start_ms": 960
+    },
+    {
+     "key": 10,
+     "start": 24,
+     "end": 46,
+     "dur_ms": 960,
+     "t_start_ms": 1000
+    }
+   ],
+   "key_diffs": [
+    10.88,
+    10.51,
+    29.44,
+    14.65,
+    7.96,
+    3.08,
+    31.32,
+    122.53,
+    121.49,
+    251.36
+   ],
+   "loop_mad_first_last_frame": 30.143,
+   "loop_mad_lastkey_firstkey": 30.14,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    10.88,
+    0.0,
+    0.0,
+    10.51,
+    0.0,
+    29.44,
+    0.0,
+    14.65,
+    0.0,
+    0.0,
+    7.96,
+    0.0,
+    0.0,
+    3.08,
+    0.0,
+    0.0,
+    31.32,
+    122.53,
+    0.0,
+    121.49,
+    251.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_Lighter.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 72,
+   "total_ms": 3000,
+   "eff_fps": 24.0,
+   "n_keys": 24,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 5,
+     "dur_ms": 250,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 2,
+     "start": 9,
+     "end": 9,
+     "dur_ms": 40,
+     "t_start_ms": 380
+    },
+    {
+     "key": 3,
+     "start": 10,
+     "end": 11,
+     "dur_ms": 80,
+     "t_start_ms": 420
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    },
+    {
+     "key": 8,
+     "start": 24,
+     "end": 26,
+     "dur_ms": 130,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 9,
+     "start": 27,
+     "end": 29,
+     "dur_ms": 120,
+     "t_start_ms": 1130
+    },
+    {
+     "key": 10,
+     "start": 30,
+     "end": 32,
+     "dur_ms": 130,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 11,
+     "start": 33,
+     "end": 35,
+     "dur_ms": 120,
+     "t_start_ms": 1380
+    },
+    {
+     "key": 12,
+     "start": 36,
+     "end": 38,
+     "dur_ms": 130,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 13,
+     "start": 39,
+     "end": 41,
+     "dur_ms": 120,
+     "t_start_ms": 1630
+    },
+    {
+     "key": 14,
+     "start": 42,
+     "end": 44,
+     "dur_ms": 130,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 15,
+     "start": 45,
+     "end": 47,
+     "dur_ms": 120,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 16,
+     "start": 48,
+     "end": 50,
+     "dur_ms": 130,
+     "t_start_ms": 2000
+    },
+    {
+     "key": 17,
+     "start": 51,
+     "end": 53,
+     "dur_ms": 120,
+     "t_start_ms": 2130
+    },
+    {
+     "key": 18,
+     "start": 54,
+     "end": 56,
+     "dur_ms": 130,
+     "t_start_ms": 2250
+    },
+    {
+     "key": 19,
+     "start": 57,
+     "end": 59,
+     "dur_ms": 120,
+     "t_start_ms": 2380
+    },
+    {
+     "key": 20,
+     "start": 60,
+     "end": 62,
+     "dur_ms": 130,
+     "t_start_ms": 2500
+    },
+    {
+     "key": 21,
+     "start": 63,
+     "end": 65,
+     "dur_ms": 120,
+     "t_start_ms": 2630
+    },
+    {
+     "key": 22,
+     "start": 66,
+     "end": 68,
+     "dur_ms": 130,
+     "t_start_ms": 2750
+    },
+    {
+     "key": 23,
+     "start": 69,
+     "end": 71,
+     "dur_ms": 120,
+     "t_start_ms": 2880
+    }
+   ],
+   "key_diffs": [
+    4.45,
+    9.88,
+    13.6,
+    6.28,
+    0.26,
+    0.25,
+    0.27,
+    0.26,
+    0.26,
+    0.25,
+    0.27,
+    0.26,
+    0.26,
+    0.25,
+    0.27,
+    0.26,
+    0.26,
+    0.25,
+    0.27,
+    0.26,
+    0.26,
+    0.25,
+    0.27
+   ],
+   "loop_mad_first_last_frame": 14.752,
+   "loop_mad_lastkey_firstkey": 14.75,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.45,
+    0.0,
+    0.0,
+    9.88,
+    13.6,
+    0.0,
+    6.28,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.27,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.27,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.27,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.27,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.26,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.27,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_Pray.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 92,
+   "total_ms": 3830,
+   "eff_fps": 24.02,
+   "n_keys": 25,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    },
+    {
+     "key": 8,
+     "start": 24,
+     "end": 26,
+     "dur_ms": 130,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 9,
+     "start": 27,
+     "end": 29,
+     "dur_ms": 120,
+     "t_start_ms": 1130
+    },
+    {
+     "key": 10,
+     "start": 30,
+     "end": 32,
+     "dur_ms": 130,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 11,
+     "start": 33,
+     "end": 35,
+     "dur_ms": 120,
+     "t_start_ms": 1380
+    },
+    {
+     "key": 12,
+     "start": 36,
+     "end": 38,
+     "dur_ms": 130,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 13,
+     "start": 39,
+     "end": 41,
+     "dur_ms": 120,
+     "t_start_ms": 1630
+    },
+    {
+     "key": 14,
+     "start": 42,
+     "end": 44,
+     "dur_ms": 130,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 15,
+     "start": 45,
+     "end": 45,
+     "dur_ms": 40,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 16,
+     "start": 46,
+     "end": 53,
+     "dur_ms": 330,
+     "t_start_ms": 1920
+    },
+    {
+     "key": 17,
+     "start": 54,
+     "end": 57,
+     "dur_ms": 170,
+     "t_start_ms": 2250
+    },
+    {
+     "key": 18,
+     "start": 58,
+     "end": 60,
+     "dur_ms": 120,
+     "t_start_ms": 2420
+    },
+    {
+     "key": 19,
+     "start": 61,
+     "end": 63,
+     "dur_ms": 130,
+     "t_start_ms": 2540
+    },
+    {
+     "key": 20,
+     "start": 64,
+     "end": 66,
+     "dur_ms": 120,
+     "t_start_ms": 2670
+    },
+    {
+     "key": 21,
+     "start": 67,
+     "end": 69,
+     "dur_ms": 130,
+     "t_start_ms": 2790
+    },
+    {
+     "key": 22,
+     "start": 70,
+     "end": 73,
+     "dur_ms": 160,
+     "t_start_ms": 2920
+    },
+    {
+     "key": 23,
+     "start": 74,
+     "end": 77,
+     "dur_ms": 170,
+     "t_start_ms": 3080
+    },
+    {
+     "key": 24,
+     "start": 78,
+     "end": 91,
+     "dur_ms": 580,
+     "t_start_ms": 3250
+    }
+   ],
+   "key_diffs": [
+    0.31,
+    0.33,
+    0.24,
+    0.29,
+    0.31,
+    0.33,
+    0.24,
+    0.29,
+    0.31,
+    0.33,
+    0.24,
+    0.29,
+    0.31,
+    0.33,
+    0.24,
+    54.57,
+    9.61,
+    19.86,
+    30.97,
+    21.46,
+    13.94,
+    14.7,
+    9.97,
+    7.2
+   ],
+   "loop_mad_first_last_frame": 35.689,
+   "loop_mad_lastkey_firstkey": 35.69,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.31,
+    0.0,
+    0.0,
+    0.33,
+    0.0,
+    0.0,
+    0.24,
+    0.0,
+    0.0,
+    0.29,
+    0.0,
+    0.0,
+    0.31,
+    0.0,
+    0.0,
+    0.33,
+    0.0,
+    0.0,
+    0.24,
+    0.0,
+    0.0,
+    0.29,
+    0.0,
+    0.0,
+    0.31,
+    0.0,
+    0.0,
+    0.33,
+    0.0,
+    0.0,
+    0.24,
+    0.0,
+    0.0,
+    0.29,
+    0.0,
+    0.0,
+    0.31,
+    0.0,
+    0.0,
+    0.33,
+    0.0,
+    0.0,
+    0.24,
+    54.57,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    9.61,
+    0.0,
+    0.0,
+    0.0,
+    19.86,
+    0.0,
+    0.0,
+    30.97,
+    0.0,
+    0.0,
+    21.46,
+    0.0,
+    0.0,
+    13.94,
+    0.0,
+    0.0,
+    14.7,
+    0.0,
+    0.0,
+    0.0,
+    9.97,
+    0.0,
+    0.0,
+    0.0,
+    7.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_PukeyKiss.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 120,
+   "total_ms": 5000,
+   "eff_fps": 24.0,
+   "n_keys": 10,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 28,
+     "dur_ms": 750,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 29,
+     "end": 47,
+     "dur_ms": 790,
+     "t_start_ms": 1210
+    },
+    {
+     "key": 6,
+     "start": 48,
+     "end": 65,
+     "dur_ms": 750,
+     "t_start_ms": 2000
+    },
+    {
+     "key": 7,
+     "start": 66,
+     "end": 82,
+     "dur_ms": 710,
+     "t_start_ms": 2750
+    },
+    {
+     "key": 8,
+     "start": 83,
+     "end": 100,
+     "dur_ms": 750,
+     "t_start_ms": 3460
+    },
+    {
+     "key": 9,
+     "start": 101,
+     "end": 119,
+     "dur_ms": 790,
+     "t_start_ms": 4210
+    }
+   ],
+   "key_diffs": [
+    28.94,
+    67.11,
+    41.48,
+    3.5,
+    179.31,
+    58.55,
+    54.27,
+    52.45,
+    30.2
+   ],
+   "loop_mad_first_last_frame": 158.319,
+   "loop_mad_lastkey_firstkey": 158.32,
+   "consec_mad": [
+    0.0,
+    0.0,
+    28.94,
+    0.0,
+    0.0,
+    67.11,
+    0.0,
+    41.48,
+    0.0,
+    0.0,
+    3.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    179.31,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    58.55,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    54.27,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    52.45,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    30.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_ResetShot.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 96,
+   "total_ms": 4000,
+   "eff_fps": 24.0,
+   "n_keys": 18,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 3,
+     "dur_ms": 170,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 4,
+     "end": 7,
+     "dur_ms": 160,
+     "t_start_ms": 170
+    },
+    {
+     "key": 2,
+     "start": 8,
+     "end": 11,
+     "dur_ms": 170,
+     "t_start_ms": 330
+    },
+    {
+     "key": 3,
+     "start": 12,
+     "end": 15,
+     "dur_ms": 170,
+     "t_start_ms": 500
+    },
+    {
+     "key": 4,
+     "start": 16,
+     "end": 19,
+     "dur_ms": 160,
+     "t_start_ms": 670
+    },
+    {
+     "key": 5,
+     "start": 20,
+     "end": 23,
+     "dur_ms": 170,
+     "t_start_ms": 830
+    },
+    {
+     "key": 6,
+     "start": 24,
+     "end": 27,
+     "dur_ms": 170,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 7,
+     "start": 28,
+     "end": 31,
+     "dur_ms": 160,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 8,
+     "start": 32,
+     "end": 35,
+     "dur_ms": 170,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 9,
+     "start": 36,
+     "end": 38,
+     "dur_ms": 130,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 10,
+     "start": 39,
+     "end": 42,
+     "dur_ms": 160,
+     "t_start_ms": 1630
+    },
+    {
+     "key": 11,
+     "start": 43,
+     "end": 46,
+     "dur_ms": 170,
+     "t_start_ms": 1790
+    },
+    {
+     "key": 12,
+     "start": 47,
+     "end": 49,
+     "dur_ms": 120,
+     "t_start_ms": 1960
+    },
+    {
+     "key": 13,
+     "start": 50,
+     "end": 51,
+     "dur_ms": 90,
+     "t_start_ms": 2080
+    },
+    {
+     "key": 14,
+     "start": 52,
+     "end": 75,
+     "dur_ms": 1000,
+     "t_start_ms": 2170
+    },
+    {
+     "key": 15,
+     "start": 76,
+     "end": 76,
+     "dur_ms": 40,
+     "t_start_ms": 3170
+    },
+    {
+     "key": 16,
+     "start": 77,
+     "end": 77,
+     "dur_ms": 40,
+     "t_start_ms": 3210
+    },
+    {
+     "key": 17,
+     "start": 78,
+     "end": 95,
+     "dur_ms": 750,
+     "t_start_ms": 3250
+    }
+   ],
+   "key_diffs": [
+    5.63,
+    6.27,
+    4.67,
+    8.46,
+    6.81,
+    8.85,
+    6.86,
+    11.38,
+    47.38,
+    26.39,
+    14.57,
+    10.07,
+    3.27,
+    1.24,
+    250.15,
+    61.9,
+    62.89
+   ],
+   "loop_mad_first_last_frame": 229.818,
+   "loop_mad_lastkey_firstkey": 229.82,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    5.63,
+    0.0,
+    0.0,
+    0.0,
+    6.27,
+    0.0,
+    0.0,
+    0.0,
+    4.67,
+    0.0,
+    0.0,
+    0.0,
+    8.46,
+    0.0,
+    0.0,
+    0.0,
+    6.81,
+    0.0,
+    0.0,
+    0.0,
+    8.85,
+    0.0,
+    0.0,
+    0.0,
+    6.86,
+    0.0,
+    0.0,
+    0.0,
+    11.38,
+    0.0,
+    0.0,
+    0.0,
+    47.38,
+    0.0,
+    0.0,
+    26.39,
+    0.0,
+    0.0,
+    0.0,
+    14.57,
+    0.0,
+    0.0,
+    0.0,
+    10.07,
+    0.0,
+    0.0,
+    3.27,
+    0.0,
+    1.24,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    250.15,
+    61.9,
+    62.89,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "Darling_Trick_TwoHand.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 102,
+   "total_ms": 4250,
+   "eff_fps": 24.0,
+   "n_keys": 19,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 5,
+     "dur_ms": 250,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 6,
+     "end": 11,
+     "dur_ms": 250,
+     "t_start_ms": 250
+    },
+    {
+     "key": 2,
+     "start": 12,
+     "end": 17,
+     "dur_ms": 250,
+     "t_start_ms": 500
+    },
+    {
+     "key": 3,
+     "start": 18,
+     "end": 21,
+     "dur_ms": 170,
+     "t_start_ms": 750
+    },
+    {
+     "key": 4,
+     "start": 22,
+     "end": 23,
+     "dur_ms": 80,
+     "t_start_ms": 920
+    },
+    {
+     "key": 5,
+     "start": 24,
+     "end": 25,
+     "dur_ms": 80,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 6,
+     "start": 26,
+     "end": 28,
+     "dur_ms": 130,
+     "t_start_ms": 1080
+    },
+    {
+     "key": 7,
+     "start": 29,
+     "end": 29,
+     "dur_ms": 40,
+     "t_start_ms": 1210
+    },
+    {
+     "key": 8,
+     "start": 30,
+     "end": 31,
+     "dur_ms": 80,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 9,
+     "start": 32,
+     "end": 35,
+     "dur_ms": 170,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 10,
+     "start": 36,
+     "end": 41,
+     "dur_ms": 250,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 11,
+     "start": 42,
+     "end": 47,
+     "dur_ms": 250,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 12,
+     "start": 48,
+     "end": 52,
+     "dur_ms": 210,
+     "t_start_ms": 2000
+    },
+    {
+     "key": 13,
+     "start": 53,
+     "end": 56,
+     "dur_ms": 170,
+     "t_start_ms": 2210
+    },
+    {
+     "key": 14,
+     "start": 57,
+     "end": 57,
+     "dur_ms": 40,
+     "t_start_ms": 2380
+    },
+    {
+     "key": 15,
+     "start": 58,
+     "end": 60,
+     "dur_ms": 120,
+     "t_start_ms": 2420
+    },
+    {
+     "key": 16,
+     "start": 61,
+     "end": 63,
+     "dur_ms": 130,
+     "t_start_ms": 2540
+    },
+    {
+     "key": 17,
+     "start": 64,
+     "end": 66,
+     "dur_ms": 120,
+     "t_start_ms": 2670
+    },
+    {
+     "key": 18,
+     "start": 67,
+     "end": 101,
+     "dur_ms": 1460,
+     "t_start_ms": 2790
+    }
+   ],
+   "key_diffs": [
+    4.71,
+    4.25,
+    3.71,
+    5.29,
+    3.78,
+    6.15,
+    13.12,
+    2.31,
+    9.34,
+    8.99,
+    4.43,
+    10.64,
+    18.73,
+    4.7,
+    4.7,
+    11.8,
+    11.95,
+    7.13
+   ],
+   "loop_mad_first_last_frame": 22.478,
+   "loop_mad_lastkey_firstkey": 22.48,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.71,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.25,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.71,
+    0.0,
+    0.0,
+    0.0,
+    5.29,
+    0.0,
+    3.78,
+    0.0,
+    6.15,
+    0.0,
+    0.0,
+    13.12,
+    2.31,
+    0.0,
+    9.34,
+    0.0,
+    0.0,
+    0.0,
+    8.99,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.43,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    10.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    18.73,
+    0.0,
+    0.0,
+    0.0,
+    4.7,
+    4.7,
+    0.0,
+    0.0,
+    11.8,
+    0.0,
+    0.0,
+    11.95,
+    0.0,
+    0.0,
+    7.13,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Bow.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 34,
+   "total_ms": 1430,
+   "eff_fps": 23.78,
+   "n_keys": 9,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 8,
+     "dur_ms": 170,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 18,
+     "dur_ms": 410,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 19,
+     "end": 21,
+     "dur_ms": 130,
+     "t_start_ms": 790
+    },
+    {
+     "key": 5,
+     "start": 22,
+     "end": 24,
+     "dur_ms": 120,
+     "t_start_ms": 920
+    },
+    {
+     "key": 6,
+     "start": 25,
+     "end": 27,
+     "dur_ms": 130,
+     "t_start_ms": 1040
+    },
+    {
+     "key": 7,
+     "start": 28,
+     "end": 30,
+     "dur_ms": 120,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 8,
+     "start": 31,
+     "end": 33,
+     "dur_ms": 140,
+     "t_start_ms": 1290
+    }
+   ],
+   "key_diffs": [
+    11.29,
+    11.31,
+    6.56,
+    6.56,
+    11.31,
+    11.29,
+    18.49,
+    9.53
+   ],
+   "loop_mad_first_last_frame": 19.246,
+   "loop_mad_lastkey_firstkey": 19.25,
+   "consec_mad": [
+    0.0,
+    11.29,
+    0.0,
+    0.0,
+    11.31,
+    0.0,
+    0.0,
+    0.0,
+    6.56,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    6.56,
+    0.0,
+    0.0,
+    11.31,
+    0.0,
+    0.0,
+    11.29,
+    0.0,
+    0.0,
+    18.49,
+    0.0,
+    0.0,
+    9.53,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Cheers_A.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 33,
+   "total_ms": 1370,
+   "eff_fps": 24.09,
+   "n_keys": 7,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 12,
+     "dur_ms": 80,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 13,
+     "end": 15,
+     "dur_ms": 130,
+     "t_start_ms": 540
+    },
+    {
+     "key": 6,
+     "start": 16,
+     "end": 32,
+     "dur_ms": 700,
+     "t_start_ms": 670
+    }
+   ],
+   "key_diffs": [
+    7.91,
+    10.87,
+    14.95,
+    10.19,
+    8.57,
+    6.48
+   ],
+   "loop_mad_first_last_frame": 17.755,
+   "loop_mad_lastkey_firstkey": 17.76,
+   "consec_mad": [
+    0.0,
+    0.0,
+    7.91,
+    0.0,
+    0.0,
+    10.87,
+    0.0,
+    0.0,
+    14.95,
+    0.0,
+    10.19,
+    0.0,
+    8.57,
+    0.0,
+    0.0,
+    6.48,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Cheers_B.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 11,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 12,
+     "dur_ms": 80,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 13,
+     "end": 14,
+     "dur_ms": 90,
+     "t_start_ms": 540
+    },
+    {
+     "key": 6,
+     "start": 15,
+     "end": 16,
+     "dur_ms": 80,
+     "t_start_ms": 630
+    },
+    {
+     "key": 7,
+     "start": 17,
+     "end": 19,
+     "dur_ms": 120,
+     "t_start_ms": 710
+    },
+    {
+     "key": 8,
+     "start": 20,
+     "end": 22,
+     "dur_ms": 130,
+     "t_start_ms": 830
+    },
+    {
+     "key": 9,
+     "start": 23,
+     "end": 24,
+     "dur_ms": 80,
+     "t_start_ms": 960
+    },
+    {
+     "key": 10,
+     "start": 25,
+     "end": 47,
+     "dur_ms": 960,
+     "t_start_ms": 1040
+    }
+   ],
+   "key_diffs": [
+    22.96,
+    26.25,
+    29.54,
+    25.38,
+    20.64,
+    32.15,
+    28.93,
+    25.45,
+    34.84,
+    18.79
+   ],
+   "loop_mad_first_last_frame": 30.393,
+   "loop_mad_lastkey_firstkey": 30.39,
+   "consec_mad": [
+    0.0,
+    0.0,
+    22.96,
+    0.0,
+    0.0,
+    26.25,
+    0.0,
+    29.54,
+    0.0,
+    0.0,
+    25.38,
+    0.0,
+    20.64,
+    0.0,
+    32.15,
+    0.0,
+    28.93,
+    0.0,
+    0.0,
+    25.45,
+    0.0,
+    0.0,
+    34.84,
+    0.0,
+    18.79,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Cheers_C1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 39,
+   "total_ms": 1620,
+   "eff_fps": 24.07,
+   "n_keys": 10,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 4,
+     "dur_ms": 210,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 5,
+     "end": 6,
+     "dur_ms": 80,
+     "t_start_ms": 210
+    },
+    {
+     "key": 2,
+     "start": 7,
+     "end": 9,
+     "dur_ms": 130,
+     "t_start_ms": 290
+    },
+    {
+     "key": 3,
+     "start": 10,
+     "end": 12,
+     "dur_ms": 120,
+     "t_start_ms": 420
+    },
+    {
+     "key": 4,
+     "start": 13,
+     "end": 14,
+     "dur_ms": 90,
+     "t_start_ms": 540
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 16,
+     "dur_ms": 80,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 18,
+     "dur_ms": 80,
+     "t_start_ms": 710
+    },
+    {
+     "key": 7,
+     "start": 19,
+     "end": 21,
+     "dur_ms": 130,
+     "t_start_ms": 790
+    },
+    {
+     "key": 8,
+     "start": 22,
+     "end": 24,
+     "dur_ms": 120,
+     "t_start_ms": 920
+    },
+    {
+     "key": 9,
+     "start": 25,
+     "end": 38,
+     "dur_ms": 580,
+     "t_start_ms": 1040
+    }
+   ],
+   "key_diffs": [
+    1.36,
+    4.41,
+    3.13,
+    5.37,
+    3.51,
+    18.4,
+    11.13,
+    10.42,
+    8.32
+   ],
+   "loop_mad_first_last_frame": 19.59,
+   "loop_mad_lastkey_firstkey": 19.59,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.36,
+    0.0,
+    4.41,
+    0.0,
+    0.0,
+    3.13,
+    0.0,
+    0.0,
+    5.37,
+    0.0,
+    3.51,
+    0.0,
+    18.4,
+    0.0,
+    11.13,
+    0.0,
+    0.0,
+    10.42,
+    0.0,
+    0.0,
+    8.32,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Cheers_C2.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 82,
+   "total_ms": 3430,
+   "eff_fps": 23.91,
+   "n_keys": 21,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 14,
+     "end": 18,
+     "dur_ms": 210,
+     "t_start_ms": 580
+    },
+    {
+     "key": 6,
+     "start": 19,
+     "end": 22,
+     "dur_ms": 170,
+     "t_start_ms": 790
+    },
+    {
+     "key": 7,
+     "start": 23,
+     "end": 25,
+     "dur_ms": 120,
+     "t_start_ms": 960
+    },
+    {
+     "key": 8,
+     "start": 26,
+     "end": 28,
+     "dur_ms": 130,
+     "t_start_ms": 1080
+    },
+    {
+     "key": 9,
+     "start": 29,
+     "end": 30,
+     "dur_ms": 80,
+     "t_start_ms": 1210
+    },
+    {
+     "key": 10,
+     "start": 31,
+     "end": 33,
+     "dur_ms": 130,
+     "t_start_ms": 1290
+    },
+    {
+     "key": 11,
+     "start": 34,
+     "end": 36,
+     "dur_ms": 120,
+     "t_start_ms": 1420
+    },
+    {
+     "key": 12,
+     "start": 37,
+     "end": 39,
+     "dur_ms": 130,
+     "t_start_ms": 1540
+    },
+    {
+     "key": 13,
+     "start": 40,
+     "end": 48,
+     "dur_ms": 370,
+     "t_start_ms": 1670
+    },
+    {
+     "key": 14,
+     "start": 49,
+     "end": 51,
+     "dur_ms": 130,
+     "t_start_ms": 2040
+    },
+    {
+     "key": 15,
+     "start": 52,
+     "end": 54,
+     "dur_ms": 120,
+     "t_start_ms": 2170
+    },
+    {
+     "key": 16,
+     "start": 55,
+     "end": 57,
+     "dur_ms": 130,
+     "t_start_ms": 2290
+    },
+    {
+     "key": 17,
+     "start": 58,
+     "end": 67,
+     "dur_ms": 410,
+     "t_start_ms": 2420
+    },
+    {
+     "key": 18,
+     "start": 68,
+     "end": 69,
+     "dur_ms": 90,
+     "t_start_ms": 2830
+    },
+    {
+     "key": 19,
+     "start": 70,
+     "end": 72,
+     "dur_ms": 120,
+     "t_start_ms": 2920
+    },
+    {
+     "key": 20,
+     "start": 73,
+     "end": 81,
+     "dur_ms": 390,
+     "t_start_ms": 3040
+    }
+   ],
+   "key_diffs": [
+    9.63,
+    22.98,
+    27.21,
+    20.66,
+    14.64,
+    14.92,
+    27.53,
+    25.4,
+    24.04,
+    5.1,
+    1.64,
+    1.06,
+    0.02,
+    7.47,
+    14.01,
+    8.36,
+    6.75,
+    6.2,
+    6.07,
+    7.87
+   ],
+   "loop_mad_first_last_frame": 33.849,
+   "loop_mad_lastkey_firstkey": 33.85,
+   "consec_mad": [
+    0.0,
+    0.0,
+    9.63,
+    0.0,
+    0.0,
+    22.98,
+    0.0,
+    0.0,
+    27.21,
+    0.0,
+    20.66,
+    0.0,
+    0.0,
+    14.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    14.92,
+    0.0,
+    0.0,
+    0.0,
+    27.53,
+    0.0,
+    0.0,
+    25.4,
+    0.0,
+    0.0,
+    24.04,
+    0.0,
+    5.1,
+    0.0,
+    0.0,
+    1.64,
+    0.0,
+    0.0,
+    1.06,
+    0.0,
+    0.0,
+    0.02,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    7.47,
+    0.0,
+    0.0,
+    14.01,
+    0.0,
+    0.0,
+    8.36,
+    0.0,
+    0.0,
+    6.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    6.2,
+    0.0,
+    6.07,
+    0.0,
+    0.0,
+    7.87,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_A1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 79,
+   "total_ms": 3290,
+   "eff_fps": 24.01,
+   "n_keys": 15,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 11,
+     "dur_ms": 170,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    },
+    {
+     "key": 8,
+     "start": 24,
+     "end": 30,
+     "dur_ms": 290,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 9,
+     "start": 31,
+     "end": 33,
+     "dur_ms": 130,
+     "t_start_ms": 1290
+    },
+    {
+     "key": 10,
+     "start": 34,
+     "end": 36,
+     "dur_ms": 120,
+     "t_start_ms": 1420
+    },
+    {
+     "key": 11,
+     "start": 37,
+     "end": 51,
+     "dur_ms": 630,
+     "t_start_ms": 1540
+    },
+    {
+     "key": 12,
+     "start": 52,
+     "end": 54,
+     "dur_ms": 120,
+     "t_start_ms": 2170
+    },
+    {
+     "key": 13,
+     "start": 55,
+     "end": 57,
+     "dur_ms": 130,
+     "t_start_ms": 2290
+    },
+    {
+     "key": 14,
+     "start": 58,
+     "end": 78,
+     "dur_ms": 870,
+     "t_start_ms": 2420
+    }
+   ],
+   "key_diffs": [
+    6.4,
+    9.66,
+    6.34,
+    8.82,
+    6.4,
+    11.22,
+    7.21,
+    3.91,
+    0.24,
+    0.23,
+    0.13,
+    0.29,
+    0.22,
+    0.13
+   ],
+   "loop_mad_first_last_frame": 13.004,
+   "loop_mad_lastkey_firstkey": 13.0,
+   "consec_mad": [
+    0.0,
+    6.4,
+    0.0,
+    0.0,
+    9.66,
+    0.0,
+    0.0,
+    6.34,
+    0.0,
+    0.0,
+    0.0,
+    8.82,
+    0.0,
+    0.0,
+    6.4,
+    0.0,
+    0.0,
+    11.22,
+    0.0,
+    0.0,
+    7.21,
+    0.0,
+    0.0,
+    3.91,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.24,
+    0.0,
+    0.0,
+    0.23,
+    0.0,
+    0.0,
+    0.13,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.29,
+    0.0,
+    0.0,
+    0.22,
+    0.0,
+    0.0,
+    0.13,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_A2.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 86,
+   "total_ms": 3580,
+   "eff_fps": 24.02,
+   "n_keys": 21,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 14,
+     "end": 16,
+     "dur_ms": 130,
+     "t_start_ms": 580
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 20,
+     "dur_ms": 170,
+     "t_start_ms": 710
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 22,
+     "dur_ms": 80,
+     "t_start_ms": 880
+    },
+    {
+     "key": 8,
+     "start": 23,
+     "end": 34,
+     "dur_ms": 500,
+     "t_start_ms": 960
+    },
+    {
+     "key": 9,
+     "start": 35,
+     "end": 36,
+     "dur_ms": 80,
+     "t_start_ms": 1460
+    },
+    {
+     "key": 10,
+     "start": 37,
+     "end": 38,
+     "dur_ms": 90,
+     "t_start_ms": 1540
+    },
+    {
+     "key": 11,
+     "start": 39,
+     "end": 39,
+     "dur_ms": 40,
+     "t_start_ms": 1630
+    },
+    {
+     "key": 12,
+     "start": 40,
+     "end": 40,
+     "dur_ms": 40,
+     "t_start_ms": 1670
+    },
+    {
+     "key": 13,
+     "start": 41,
+     "end": 42,
+     "dur_ms": 80,
+     "t_start_ms": 1710
+    },
+    {
+     "key": 14,
+     "start": 43,
+     "end": 44,
+     "dur_ms": 90,
+     "t_start_ms": 1790
+    },
+    {
+     "key": 15,
+     "start": 45,
+     "end": 48,
+     "dur_ms": 160,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 16,
+     "start": 49,
+     "end": 52,
+     "dur_ms": 170,
+     "t_start_ms": 2040
+    },
+    {
+     "key": 17,
+     "start": 53,
+     "end": 54,
+     "dur_ms": 80,
+     "t_start_ms": 2210
+    },
+    {
+     "key": 18,
+     "start": 55,
+     "end": 57,
+     "dur_ms": 130,
+     "t_start_ms": 2290
+    },
+    {
+     "key": 19,
+     "start": 58,
+     "end": 59,
+     "dur_ms": 80,
+     "t_start_ms": 2420
+    },
+    {
+     "key": 20,
+     "start": 60,
+     "end": 85,
+     "dur_ms": 1080,
+     "t_start_ms": 2500
+    }
+   ],
+   "key_diffs": [
+    6.4,
+    9.66,
+    6.34,
+    8.82,
+    6.41,
+    19.75,
+    1.93,
+    1.93,
+    11.32,
+    32.78,
+    22.71,
+    10.31,
+    8.75,
+    22.51,
+    33.04,
+    11.39,
+    12.83,
+    41.03,
+    38.48,
+    25.05
+   ],
+   "loop_mad_first_last_frame": 31.602,
+   "loop_mad_lastkey_firstkey": 31.6,
+   "consec_mad": [
+    0.0,
+    6.4,
+    0.0,
+    0.0,
+    9.66,
+    0.0,
+    0.0,
+    6.34,
+    0.0,
+    0.0,
+    8.82,
+    0.0,
+    0.0,
+    6.41,
+    0.0,
+    0.0,
+    19.75,
+    0.0,
+    0.0,
+    0.0,
+    1.93,
+    0.0,
+    1.93,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    11.32,
+    0.0,
+    32.78,
+    0.0,
+    22.71,
+    10.31,
+    8.75,
+    0.0,
+    22.51,
+    0.0,
+    33.04,
+    0.0,
+    0.0,
+    0.0,
+    11.39,
+    0.0,
+    0.0,
+    0.0,
+    12.83,
+    0.0,
+    41.03,
+    0.0,
+    0.0,
+    38.48,
+    0.0,
+    25.05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_A_Base.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 30,
+   "total_ms": 1250,
+   "eff_fps": 24.0,
+   "n_keys": 9,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 11,
+     "dur_ms": 170,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    },
+    {
+     "key": 8,
+     "start": 24,
+     "end": 29,
+     "dur_ms": 250,
+     "t_start_ms": 1000
+    }
+   ],
+   "key_diffs": [
+    6.4,
+    9.66,
+    6.33,
+    8.82,
+    6.41,
+    11.18,
+    7.28,
+    3.98
+   ],
+   "loop_mad_first_last_frame": 12.925,
+   "loop_mad_lastkey_firstkey": 12.93,
+   "consec_mad": [
+    0.0,
+    6.4,
+    0.0,
+    0.0,
+    9.66,
+    0.0,
+    0.0,
+    6.33,
+    0.0,
+    0.0,
+    0.0,
+    8.82,
+    0.0,
+    0.0,
+    6.41,
+    0.0,
+    0.0,
+    11.18,
+    0.0,
+    0.0,
+    7.28,
+    0.0,
+    0.0,
+    3.98,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_B1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 63,
+   "total_ms": 2620,
+   "eff_fps": 24.05,
+   "n_keys": 14,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 11,
+     "dur_ms": 170,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 16,
+     "dur_ms": 80,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 19,
+     "dur_ms": 120,
+     "t_start_ms": 710
+    },
+    {
+     "key": 7,
+     "start": 20,
+     "end": 33,
+     "dur_ms": 590,
+     "t_start_ms": 830
+    },
+    {
+     "key": 8,
+     "start": 34,
+     "end": 36,
+     "dur_ms": 120,
+     "t_start_ms": 1420
+    },
+    {
+     "key": 9,
+     "start": 37,
+     "end": 39,
+     "dur_ms": 130,
+     "t_start_ms": 1540
+    },
+    {
+     "key": 10,
+     "start": 40,
+     "end": 55,
+     "dur_ms": 660,
+     "t_start_ms": 1670
+    },
+    {
+     "key": 11,
+     "start": 56,
+     "end": 57,
+     "dur_ms": 90,
+     "t_start_ms": 2330
+    },
+    {
+     "key": 12,
+     "start": 58,
+     "end": 60,
+     "dur_ms": 120,
+     "t_start_ms": 2420
+    },
+    {
+     "key": 13,
+     "start": 61,
+     "end": 62,
+     "dur_ms": 80,
+     "t_start_ms": 2540
+    }
+   ],
+   "key_diffs": [
+    7.22,
+    21.45,
+    17.43,
+    11.14,
+    18.4,
+    22.16,
+    12.82,
+    0.47,
+    0.41,
+    0.43,
+    0.53,
+    0.4,
+    0.43
+   ],
+   "loop_mad_first_last_frame": 13.367,
+   "loop_mad_lastkey_firstkey": 13.37,
+   "consec_mad": [
+    0.0,
+    0.0,
+    7.22,
+    0.0,
+    0.0,
+    21.45,
+    0.0,
+    17.43,
+    0.0,
+    0.0,
+    0.0,
+    11.14,
+    0.0,
+    0.0,
+    18.4,
+    0.0,
+    22.16,
+    0.0,
+    0.0,
+    12.82,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.47,
+    0.0,
+    0.0,
+    0.41,
+    0.0,
+    0.0,
+    0.43,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.53,
+    0.0,
+    0.4,
+    0.0,
+    0.0,
+    0.43,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_B2.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 70,
+   "total_ms": 2930,
+   "eff_fps": 23.89,
+   "n_keys": 22,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 11,
+     "dur_ms": 170,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 16,
+     "dur_ms": 80,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 19,
+     "dur_ms": 120,
+     "t_start_ms": 710
+    },
+    {
+     "key": 7,
+     "start": 20,
+     "end": 29,
+     "dur_ms": 420,
+     "t_start_ms": 830
+    },
+    {
+     "key": 8,
+     "start": 30,
+     "end": 31,
+     "dur_ms": 80,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 9,
+     "start": 32,
+     "end": 40,
+     "dur_ms": 380,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 10,
+     "start": 41,
+     "end": 42,
+     "dur_ms": 80,
+     "t_start_ms": 1710
+    },
+    {
+     "key": 11,
+     "start": 43,
+     "end": 44,
+     "dur_ms": 90,
+     "t_start_ms": 1790
+    },
+    {
+     "key": 12,
+     "start": 45,
+     "end": 45,
+     "dur_ms": 40,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 13,
+     "start": 46,
+     "end": 46,
+     "dur_ms": 40,
+     "t_start_ms": 1920
+    },
+    {
+     "key": 14,
+     "start": 47,
+     "end": 48,
+     "dur_ms": 80,
+     "t_start_ms": 1960
+    },
+    {
+     "key": 15,
+     "start": 49,
+     "end": 50,
+     "dur_ms": 90,
+     "t_start_ms": 2040
+    },
+    {
+     "key": 16,
+     "start": 51,
+     "end": 54,
+     "dur_ms": 160,
+     "t_start_ms": 2130
+    },
+    {
+     "key": 17,
+     "start": 55,
+     "end": 58,
+     "dur_ms": 170,
+     "t_start_ms": 2290
+    },
+    {
+     "key": 18,
+     "start": 59,
+     "end": 60,
+     "dur_ms": 80,
+     "t_start_ms": 2460
+    },
+    {
+     "key": 19,
+     "start": 61,
+     "end": 63,
+     "dur_ms": 130,
+     "t_start_ms": 2540
+    },
+    {
+     "key": 20,
+     "start": 64,
+     "end": 65,
+     "dur_ms": 80,
+     "t_start_ms": 2670
+    },
+    {
+     "key": 21,
+     "start": 66,
+     "end": 69,
+     "dur_ms": 180,
+     "t_start_ms": 2750
+    }
+   ],
+   "key_diffs": [
+    7.23,
+    21.47,
+    17.44,
+    11.15,
+    18.41,
+    22.18,
+    23.31,
+    1.95,
+    1.95,
+    10.79,
+    31.98,
+    22.71,
+    10.31,
+    8.75,
+    22.51,
+    33.06,
+    11.4,
+    12.83,
+    41.05,
+    38.51,
+    25.21
+   ],
+   "loop_mad_first_last_frame": 34.355,
+   "loop_mad_lastkey_firstkey": 34.36,
+   "consec_mad": [
+    0.0,
+    0.0,
+    7.23,
+    0.0,
+    0.0,
+    21.47,
+    0.0,
+    17.44,
+    0.0,
+    0.0,
+    0.0,
+    11.15,
+    0.0,
+    0.0,
+    18.41,
+    0.0,
+    22.18,
+    0.0,
+    0.0,
+    23.31,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.95,
+    0.0,
+    1.95,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    10.79,
+    0.0,
+    31.98,
+    0.0,
+    22.71,
+    10.31,
+    8.75,
+    0.0,
+    22.51,
+    0.0,
+    33.06,
+    0.0,
+    0.0,
+    0.0,
+    11.4,
+    0.0,
+    0.0,
+    0.0,
+    12.83,
+    0.0,
+    41.05,
+    0.0,
+    0.0,
+    38.51,
+    0.0,
+    25.21,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_C1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 84,
+   "total_ms": 3500,
+   "eff_fps": 24.0,
+   "n_keys": 20,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 12,
+     "dur_ms": 160,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 13,
+     "end": 14,
+     "dur_ms": 90,
+     "t_start_ms": 540
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 18,
+     "dur_ms": 160,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 19,
+     "end": 21,
+     "dur_ms": 130,
+     "t_start_ms": 790
+    },
+    {
+     "key": 7,
+     "start": 22,
+     "end": 23,
+     "dur_ms": 80,
+     "t_start_ms": 920
+    },
+    {
+     "key": 8,
+     "start": 24,
+     "end": 26,
+     "dur_ms": 130,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 9,
+     "start": 27,
+     "end": 29,
+     "dur_ms": 120,
+     "t_start_ms": 1130
+    },
+    {
+     "key": 10,
+     "start": 30,
+     "end": 32,
+     "dur_ms": 130,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 11,
+     "start": 33,
+     "end": 35,
+     "dur_ms": 120,
+     "t_start_ms": 1380
+    },
+    {
+     "key": 12,
+     "start": 36,
+     "end": 38,
+     "dur_ms": 130,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 13,
+     "start": 39,
+     "end": 41,
+     "dur_ms": 120,
+     "t_start_ms": 1630
+    },
+    {
+     "key": 14,
+     "start": 42,
+     "end": 44,
+     "dur_ms": 130,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 15,
+     "start": 45,
+     "end": 47,
+     "dur_ms": 120,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 16,
+     "start": 48,
+     "end": 50,
+     "dur_ms": 130,
+     "t_start_ms": 2000
+    },
+    {
+     "key": 17,
+     "start": 51,
+     "end": 64,
+     "dur_ms": 580,
+     "t_start_ms": 2130
+    },
+    {
+     "key": 18,
+     "start": 65,
+     "end": 67,
+     "dur_ms": 120,
+     "t_start_ms": 2710
+    },
+    {
+     "key": 19,
+     "start": 68,
+     "end": 83,
+     "dur_ms": 670,
+     "t_start_ms": 2830
+    }
+   ],
+   "key_diffs": [
+    16.68,
+    32.42,
+    34.93,
+    45.51,
+    42.71,
+    5.75,
+    9.57,
+    10.43,
+    0.04,
+    0.03,
+    0.05,
+    0.04,
+    0.03,
+    0.05,
+    0.04,
+    0.03,
+    4.27,
+    10.98,
+    8.8
+   ],
+   "loop_mad_first_last_frame": 48.304,
+   "loop_mad_lastkey_firstkey": 48.3,
+   "consec_mad": [
+    0.0,
+    0.0,
+    16.68,
+    0.0,
+    0.0,
+    32.42,
+    0.0,
+    0.0,
+    34.93,
+    0.0,
+    0.0,
+    0.0,
+    45.51,
+    0.0,
+    42.71,
+    0.0,
+    0.0,
+    0.0,
+    5.75,
+    0.0,
+    0.0,
+    9.57,
+    0.0,
+    10.43,
+    0.0,
+    0.0,
+    0.04,
+    0.0,
+    0.0,
+    0.03,
+    0.0,
+    0.0,
+    0.05,
+    0.0,
+    0.0,
+    0.04,
+    0.0,
+    0.0,
+    0.03,
+    0.0,
+    0.0,
+    0.05,
+    0.0,
+    0.0,
+    0.04,
+    0.0,
+    0.0,
+    0.03,
+    0.0,
+    0.0,
+    4.27,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    10.98,
+    0.0,
+    0.0,
+    8.8,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Drink_C2.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 104,
+   "total_ms": 4330,
+   "eff_fps": 24.02,
+   "n_keys": 32,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 12,
+     "dur_ms": 160,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 13,
+     "end": 14,
+     "dur_ms": 90,
+     "t_start_ms": 540
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 18,
+     "dur_ms": 160,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 19,
+     "end": 21,
+     "dur_ms": 130,
+     "t_start_ms": 790
+    },
+    {
+     "key": 7,
+     "start": 22,
+     "end": 23,
+     "dur_ms": 80,
+     "t_start_ms": 920
+    },
+    {
+     "key": 8,
+     "start": 24,
+     "end": 26,
+     "dur_ms": 130,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 9,
+     "start": 27,
+     "end": 29,
+     "dur_ms": 120,
+     "t_start_ms": 1130
+    },
+    {
+     "key": 10,
+     "start": 30,
+     "end": 32,
+     "dur_ms": 130,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 11,
+     "start": 33,
+     "end": 35,
+     "dur_ms": 120,
+     "t_start_ms": 1380
+    },
+    {
+     "key": 12,
+     "start": 36,
+     "end": 38,
+     "dur_ms": 130,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 13,
+     "start": 39,
+     "end": 41,
+     "dur_ms": 120,
+     "t_start_ms": 1630
+    },
+    {
+     "key": 14,
+     "start": 42,
+     "end": 44,
+     "dur_ms": 130,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 15,
+     "start": 45,
+     "end": 47,
+     "dur_ms": 120,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 16,
+     "start": 48,
+     "end": 50,
+     "dur_ms": 130,
+     "t_start_ms": 2000
+    },
+    {
+     "key": 17,
+     "start": 51,
+     "end": 52,
+     "dur_ms": 80,
+     "t_start_ms": 2130
+    },
+    {
+     "key": 18,
+     "start": 53,
+     "end": 58,
+     "dur_ms": 250,
+     "t_start_ms": 2210
+    },
+    {
+     "key": 19,
+     "start": 59,
+     "end": 60,
+     "dur_ms": 80,
+     "t_start_ms": 2460
+    },
+    {
+     "key": 20,
+     "start": 61,
+     "end": 72,
+     "dur_ms": 500,
+     "t_start_ms": 2540
+    },
+    {
+     "key": 21,
+     "start": 73,
+     "end": 75,
+     "dur_ms": 130,
+     "t_start_ms": 3040
+    },
+    {
+     "key": 22,
+     "start": 76,
+     "end": 79,
+     "dur_ms": 160,
+     "t_start_ms": 3170
+    },
+    {
+     "key": 23,
+     "start": 80,
+     "end": 83,
+     "dur_ms": 170,
+     "t_start_ms": 3330
+    },
+    {
+     "key": 24,
+     "start": 84,
+     "end": 87,
+     "dur_ms": 170,
+     "t_start_ms": 3500
+    },
+    {
+     "key": 25,
+     "start": 88,
+     "end": 90,
+     "dur_ms": 120,
+     "t_start_ms": 3670
+    },
+    {
+     "key": 26,
+     "start": 91,
+     "end": 93,
+     "dur_ms": 130,
+     "t_start_ms": 3790
+    },
+    {
+     "key": 27,
+     "start": 94,
+     "end": 96,
+     "dur_ms": 120,
+     "t_start_ms": 3920
+    },
+    {
+     "key": 28,
+     "start": 97,
+     "end": 98,
+     "dur_ms": 90,
+     "t_start_ms": 4040
+    },
+    {
+     "key": 29,
+     "start": 99,
+     "end": 99,
+     "dur_ms": 40,
+     "t_start_ms": 4130
+    },
+    {
+     "key": 30,
+     "start": 100,
+     "end": 101,
+     "dur_ms": 80,
+     "t_start_ms": 4170
+    },
+    {
+     "key": 31,
+     "start": 102,
+     "end": 103,
+     "dur_ms": 80,
+     "t_start_ms": 4250
+    }
+   ],
+   "key_diffs": [
+    16.67,
+    32.39,
+    34.91,
+    45.47,
+    42.68,
+    5.75,
+    9.56,
+    10.43,
+    0.04,
+    0.03,
+    0.05,
+    0.04,
+    0.03,
+    0.05,
+    0.04,
+    0.03,
+    16.83,
+    5.82,
+    3.17,
+    3.17,
+    11.33,
+    22.51,
+    58.95,
+    33.76,
+    37.78,
+    43.69,
+    13.36,
+    7.46,
+    28.6,
+    75.49,
+    34.88
+   ],
+   "loop_mad_first_last_frame": 67.947,
+   "loop_mad_lastkey_firstkey": 67.95,
+   "consec_mad": [
+    0.0,
+    0.0,
+    16.67,
+    0.0,
+    0.0,
+    32.39,
+    0.0,
+    0.0,
+    34.91,
+    0.0,
+    0.0,
+    0.0,
+    45.47,
+    0.0,
+    42.68,
+    0.0,
+    0.0,
+    0.0,
+    5.75,
+    0.0,
+    0.0,
+    9.56,
+    0.0,
+    10.43,
+    0.0,
+    0.0,
+    0.04,
+    0.0,
+    0.0,
+    0.03,
+    0.0,
+    0.0,
+    0.05,
+    0.0,
+    0.0,
+    0.04,
+    0.0,
+    0.0,
+    0.03,
+    0.0,
+    0.0,
+    0.05,
+    0.0,
+    0.0,
+    0.04,
+    0.0,
+    0.0,
+    0.03,
+    0.0,
+    0.0,
+    16.83,
+    0.0,
+    5.82,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.17,
+    0.0,
+    3.17,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    11.33,
+    0.0,
+    0.0,
+    22.51,
+    0.0,
+    0.0,
+    0.0,
+    58.95,
+    0.0,
+    0.0,
+    0.0,
+    33.76,
+    0.0,
+    0.0,
+    0.0,
+    37.78,
+    0.0,
+    0.0,
+    43.69,
+    0.0,
+    0.0,
+    13.36,
+    0.0,
+    0.0,
+    7.46,
+    0.0,
+    28.6,
+    75.49,
+    0.0,
+    34.88,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_ProposalAccepted_A.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 8,
+   "total_ms": 330,
+   "eff_fps": 24.24,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    }
+   ],
+   "key_diffs": [
+    12.6,
+    27.54,
+    18.43
+   ],
+   "loop_mad_first_last_frame": 27.056,
+   "loop_mad_lastkey_firstkey": 27.06,
+   "consec_mad": [
+    0.0,
+    12.6,
+    0.0,
+    27.54,
+    0.0,
+    18.43,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_ProposalAccepted_B.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 8,
+   "total_ms": 330,
+   "eff_fps": 24.24,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    }
+   ],
+   "key_diffs": [
+    12.6,
+    27.34,
+    18.21
+   ],
+   "loop_mad_first_last_frame": 26.886,
+   "loop_mad_lastkey_firstkey": 26.89,
+   "consec_mad": [
+    0.0,
+    12.6,
+    0.0,
+    27.34,
+    0.0,
+    18.21,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_ProposalAccepted_C.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 8,
+   "total_ms": 330,
+   "eff_fps": 24.24,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    }
+   ],
+   "key_diffs": [
+    12.55,
+    27.64,
+    18.35
+   ],
+   "loop_mad_first_last_frame": 27.045,
+   "loop_mad_lastkey_firstkey": 27.04,
+   "consec_mad": [
+    0.0,
+    12.55,
+    0.0,
+    27.64,
+    0.0,
+    18.35,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Proposal_A.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 14,
+   "total_ms": 580,
+   "eff_fps": 24.14,
+   "n_keys": 5,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    }
+   ],
+   "key_diffs": [
+    19.86,
+    19.54,
+    26.49,
+    11.44
+   ],
+   "loop_mad_first_last_frame": 20.615,
+   "loop_mad_lastkey_firstkey": 20.62,
+   "consec_mad": [
+    0.0,
+    0.0,
+    19.86,
+    0.0,
+    0.0,
+    19.54,
+    0.0,
+    26.49,
+    0.0,
+    0.0,
+    11.44,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Proposal_B.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 14,
+   "total_ms": 580,
+   "eff_fps": 24.14,
+   "n_keys": 5,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    }
+   ],
+   "key_diffs": [
+    19.8,
+    19.5,
+    26.61,
+    11.44
+   ],
+   "loop_mad_first_last_frame": 20.505,
+   "loop_mad_lastkey_firstkey": 20.5,
+   "consec_mad": [
+    0.0,
+    0.0,
+    19.8,
+    0.0,
+    0.0,
+    19.5,
+    0.0,
+    26.61,
+    0.0,
+    0.0,
+    11.44,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Proposal_C.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 14,
+   "total_ms": 580,
+   "eff_fps": 24.14,
+   "n_keys": 5,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 7,
+     "dur_ms": 80,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    }
+   ],
+   "key_diffs": [
+    19.75,
+    19.32,
+    26.69,
+    11.8
+   ],
+   "loop_mad_first_last_frame": 20.587,
+   "loop_mad_lastkey_firstkey": 20.59,
+   "consec_mad": [
+    0.0,
+    0.0,
+    19.75,
+    0.0,
+    0.0,
+    19.32,
+    0.0,
+    26.69,
+    0.0,
+    0.0,
+    11.8,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Puke_01.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 33,
+   "total_ms": 1370,
+   "eff_fps": 24.09,
+   "n_keys": 9,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 12,
+     "dur_ms": 160,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 13,
+     "end": 17,
+     "dur_ms": 210,
+     "t_start_ms": 540
+    },
+    {
+     "key": 5,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 6,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    },
+    {
+     "key": 7,
+     "start": 24,
+     "end": 26,
+     "dur_ms": 130,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 8,
+     "start": 27,
+     "end": 32,
+     "dur_ms": 240,
+     "t_start_ms": 1130
+    }
+   ],
+   "key_diffs": [
+    5.06,
+    13.42,
+    5.98,
+    8.23,
+    31.43,
+    5.95,
+    4.34,
+    3.63
+   ],
+   "loop_mad_first_last_frame": 33.375,
+   "loop_mad_lastkey_firstkey": 33.37,
+   "consec_mad": [
+    0.0,
+    0.0,
+    5.06,
+    0.0,
+    0.0,
+    13.42,
+    0.0,
+    0.0,
+    5.98,
+    0.0,
+    0.0,
+    0.0,
+    8.23,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    31.43,
+    0.0,
+    0.0,
+    5.95,
+    0.0,
+    0.0,
+    4.34,
+    0.0,
+    0.0,
+    3.63,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Puke_02.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 37,
+   "total_ms": 1540,
+   "eff_fps": 24.03,
+   "n_keys": 10,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 5,
+     "dur_ms": 250,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 2,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 3,
+     "start": 12,
+     "end": 15,
+     "dur_ms": 170,
+     "t_start_ms": 500
+    },
+    {
+     "key": 4,
+     "start": 16,
+     "end": 19,
+     "dur_ms": 160,
+     "t_start_ms": 670
+    },
+    {
+     "key": 5,
+     "start": 20,
+     "end": 23,
+     "dur_ms": 170,
+     "t_start_ms": 830
+    },
+    {
+     "key": 6,
+     "start": 24,
+     "end": 27,
+     "dur_ms": 170,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 7,
+     "start": 28,
+     "end": 29,
+     "dur_ms": 80,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 8,
+     "start": 30,
+     "end": 33,
+     "dur_ms": 170,
+     "t_start_ms": 1250
+    },
+    {
+     "key": 9,
+     "start": 34,
+     "end": 36,
+     "dur_ms": 120,
+     "t_start_ms": 1420
+    }
+   ],
+   "key_diffs": [
+    3.97,
+    12.92,
+    17.51,
+    11.4,
+    12.22,
+    18.76,
+    28.64,
+    17.24,
+    8.59
+   ],
+   "loop_mad_first_last_frame": 29.725,
+   "loop_mad_lastkey_firstkey": 29.73,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.97,
+    0.0,
+    0.0,
+    12.92,
+    0.0,
+    0.0,
+    17.51,
+    0.0,
+    0.0,
+    0.0,
+    11.4,
+    0.0,
+    0.0,
+    0.0,
+    12.22,
+    0.0,
+    0.0,
+    0.0,
+    18.76,
+    0.0,
+    0.0,
+    0.0,
+    28.64,
+    0.0,
+    17.24,
+    0.0,
+    0.0,
+    0.0,
+    8.59,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Puke_03.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 7,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 3,
+     "dur_ms": 170,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 4,
+     "end": 8,
+     "dur_ms": 210,
+     "t_start_ms": 170
+    },
+    {
+     "key": 2,
+     "start": 9,
+     "end": 13,
+     "dur_ms": 200,
+     "t_start_ms": 380
+    },
+    {
+     "key": 3,
+     "start": 14,
+     "end": 18,
+     "dur_ms": 210,
+     "t_start_ms": 580
+    },
+    {
+     "key": 4,
+     "start": 19,
+     "end": 21,
+     "dur_ms": 130,
+     "t_start_ms": 790
+    },
+    {
+     "key": 5,
+     "start": 22,
+     "end": 22,
+     "dur_ms": 40,
+     "t_start_ms": 920
+    },
+    {
+     "key": 6,
+     "start": 23,
+     "end": 23,
+     "dur_ms": 40,
+     "t_start_ms": 960
+    }
+   ],
+   "key_diffs": [
+    8.5,
+    16.36,
+    11.75,
+    18.62,
+    27.78,
+    19.0
+   ],
+   "loop_mad_first_last_frame": 33.8,
+   "loop_mad_lastkey_firstkey": 33.8,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    8.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    16.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    11.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    18.62,
+    0.0,
+    0.0,
+    27.78,
+    19.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Puke_04.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 119,
+   "total_ms": 4960,
+   "eff_fps": 23.99,
+   "n_keys": 33,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 3,
+     "dur_ms": 170,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 4,
+     "end": 7,
+     "dur_ms": 160,
+     "t_start_ms": 170
+    },
+    {
+     "key": 2,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 3,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    },
+    {
+     "key": 4,
+     "start": 14,
+     "end": 16,
+     "dur_ms": 130,
+     "t_start_ms": 580
+    },
+    {
+     "key": 5,
+     "start": 17,
+     "end": 20,
+     "dur_ms": 170,
+     "t_start_ms": 710
+    },
+    {
+     "key": 6,
+     "start": 21,
+     "end": 24,
+     "dur_ms": 160,
+     "t_start_ms": 880
+    },
+    {
+     "key": 7,
+     "start": 25,
+     "end": 27,
+     "dur_ms": 130,
+     "t_start_ms": 1040
+    },
+    {
+     "key": 8,
+     "start": 28,
+     "end": 30,
+     "dur_ms": 120,
+     "t_start_ms": 1170
+    },
+    {
+     "key": 9,
+     "start": 31,
+     "end": 35,
+     "dur_ms": 210,
+     "t_start_ms": 1290
+    },
+    {
+     "key": 10,
+     "start": 36,
+     "end": 37,
+     "dur_ms": 80,
+     "t_start_ms": 1500
+    },
+    {
+     "key": 11,
+     "start": 38,
+     "end": 41,
+     "dur_ms": 170,
+     "t_start_ms": 1580
+    },
+    {
+     "key": 12,
+     "start": 42,
+     "end": 44,
+     "dur_ms": 130,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 13,
+     "start": 45,
+     "end": 47,
+     "dur_ms": 120,
+     "t_start_ms": 1880
+    },
+    {
+     "key": 14,
+     "start": 48,
+     "end": 50,
+     "dur_ms": 130,
+     "t_start_ms": 2000
+    },
+    {
+     "key": 15,
+     "start": 51,
+     "end": 54,
+     "dur_ms": 160,
+     "t_start_ms": 2130
+    },
+    {
+     "key": 16,
+     "start": 55,
+     "end": 58,
+     "dur_ms": 170,
+     "t_start_ms": 2290
+    },
+    {
+     "key": 17,
+     "start": 59,
+     "end": 61,
+     "dur_ms": 120,
+     "t_start_ms": 2460
+    },
+    {
+     "key": 18,
+     "start": 62,
+     "end": 65,
+     "dur_ms": 170,
+     "t_start_ms": 2580
+    },
+    {
+     "key": 19,
+     "start": 66,
+     "end": 70,
+     "dur_ms": 210,
+     "t_start_ms": 2750
+    },
+    {
+     "key": 20,
+     "start": 71,
+     "end": 73,
+     "dur_ms": 120,
+     "t_start_ms": 2960
+    },
+    {
+     "key": 21,
+     "start": 74,
+     "end": 76,
+     "dur_ms": 130,
+     "t_start_ms": 3080
+    },
+    {
+     "key": 22,
+     "start": 77,
+     "end": 80,
+     "dur_ms": 170,
+     "t_start_ms": 3210
+    },
+    {
+     "key": 23,
+     "start": 81,
+     "end": 84,
+     "dur_ms": 160,
+     "t_start_ms": 3380
+    },
+    {
+     "key": 24,
+     "start": 85,
+     "end": 87,
+     "dur_ms": 130,
+     "t_start_ms": 3540
+    },
+    {
+     "key": 25,
+     "start": 88,
+     "end": 89,
+     "dur_ms": 80,
+     "t_start_ms": 3670
+    },
+    {
+     "key": 26,
+     "start": 90,
+     "end": 91,
+     "dur_ms": 80,
+     "t_start_ms": 3750
+    },
+    {
+     "key": 27,
+     "start": 92,
+     "end": 94,
+     "dur_ms": 130,
+     "t_start_ms": 3830
+    },
+    {
+     "key": 28,
+     "start": 95,
+     "end": 97,
+     "dur_ms": 120,
+     "t_start_ms": 3960
+    },
+    {
+     "key": 29,
+     "start": 98,
+     "end": 100,
+     "dur_ms": 130,
+     "t_start_ms": 4080
+    },
+    {
+     "key": 30,
+     "start": 101,
+     "end": 103,
+     "dur_ms": 120,
+     "t_start_ms": 4210
+    },
+    {
+     "key": 31,
+     "start": 104,
+     "end": 106,
+     "dur_ms": 130,
+     "t_start_ms": 4330
+    },
+    {
+     "key": 32,
+     "start": 107,
+     "end": 118,
+     "dur_ms": 500,
+     "t_start_ms": 4460
+    }
+   ],
+   "key_diffs": [
+    14.36,
+    11.26,
+    7.27,
+    8.6,
+    15.53,
+    14.36,
+    11.26,
+    7.27,
+    8.6,
+    15.53,
+    14.36,
+    11.26,
+    7.27,
+    8.6,
+    15.53,
+    14.36,
+    11.26,
+    7.27,
+    8.6,
+    15.53,
+    16.33,
+    14.8,
+    15.28,
+    19.97,
+    25.23,
+    29.03,
+    25.93,
+    34.22,
+    27.87,
+    29.97,
+    26.22,
+    3.82
+   ],
+   "loop_mad_first_last_frame": 47.84,
+   "loop_mad_lastkey_firstkey": 47.84,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    14.36,
+    0.0,
+    0.0,
+    0.0,
+    11.26,
+    0.0,
+    0.0,
+    7.27,
+    0.0,
+    0.0,
+    8.6,
+    0.0,
+    0.0,
+    15.53,
+    0.0,
+    0.0,
+    0.0,
+    14.36,
+    0.0,
+    0.0,
+    0.0,
+    11.26,
+    0.0,
+    0.0,
+    7.27,
+    0.0,
+    0.0,
+    8.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    15.53,
+    0.0,
+    14.36,
+    0.0,
+    0.0,
+    0.0,
+    11.26,
+    0.0,
+    0.0,
+    7.27,
+    0.0,
+    0.0,
+    8.6,
+    0.0,
+    0.0,
+    15.53,
+    0.0,
+    0.0,
+    0.0,
+    14.36,
+    0.0,
+    0.0,
+    0.0,
+    11.26,
+    0.0,
+    0.0,
+    7.27,
+    0.0,
+    0.0,
+    0.0,
+    8.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    15.53,
+    0.0,
+    0.0,
+    16.33,
+    0.0,
+    0.0,
+    14.8,
+    0.0,
+    0.0,
+    0.0,
+    15.28,
+    0.0,
+    0.0,
+    0.0,
+    19.97,
+    0.0,
+    0.0,
+    25.23,
+    0.0,
+    29.03,
+    0.0,
+    25.93,
+    0.0,
+    0.0,
+    34.22,
+    0.0,
+    0.0,
+    27.87,
+    0.0,
+    0.0,
+    29.97,
+    0.0,
+    0.0,
+    26.22,
+    0.0,
+    0.0,
+    3.82,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Puke_05.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    }
+   ],
+   "key_diffs": [
+    3.65,
+    4.02,
+    4.2,
+    3.96,
+    3.65,
+    4.02,
+    4.2
+   ],
+   "loop_mad_first_last_frame": 3.957,
+   "loop_mad_lastkey_firstkey": 3.96,
+   "consec_mad": [
+    0.0,
+    0.0,
+    3.65,
+    0.0,
+    0.0,
+    4.02,
+    0.0,
+    0.0,
+    4.2,
+    0.0,
+    0.0,
+    3.96,
+    0.0,
+    0.0,
+    3.65,
+    0.0,
+    0.0,
+    4.02,
+    0.0,
+    0.0,
+    4.2,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Result_A1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 20,
+   "total_ms": 830,
+   "eff_fps": 24.1,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 8,
+     "dur_ms": 380,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 2,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 3,
+     "start": 15,
+     "end": 19,
+     "dur_ms": 200,
+     "t_start_ms": 630
+    }
+   ],
+   "key_diffs": [
+    0.51,
+    0.43,
+    0.23
+   ],
+   "loop_mad_first_last_frame": 0.0,
+   "loop_mad_lastkey_firstkey": 0.0,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.51,
+    0.0,
+    0.0,
+    0.43,
+    0.0,
+    0.0,
+    0.23,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Result_A2.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 13,
+   "total_ms": 540,
+   "eff_fps": 24.07,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 4,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 5,
+     "start": 11,
+     "end": 12,
+     "dur_ms": 80,
+     "t_start_ms": 460
+    }
+   ],
+   "key_diffs": [
+    14.98,
+    16.65,
+    13.26,
+    12.97,
+    8.69
+   ],
+   "loop_mad_first_last_frame": 15.003,
+   "loop_mad_lastkey_firstkey": 15.0,
+   "consec_mad": [
+    0.0,
+    14.98,
+    0.0,
+    16.65,
+    0.0,
+    13.26,
+    0.0,
+    0.0,
+    12.97,
+    0.0,
+    8.69,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Result_B1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 20,
+   "total_ms": 830,
+   "eff_fps": 24.1,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 8,
+     "dur_ms": 380,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 2,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 3,
+     "start": 15,
+     "end": 19,
+     "dur_ms": 200,
+     "t_start_ms": 630
+    }
+   ],
+   "key_diffs": [
+    0.47,
+    0.38,
+    0.4
+   ],
+   "loop_mad_first_last_frame": 0.0,
+   "loop_mad_lastkey_firstkey": 0.0,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.47,
+    0.0,
+    0.0,
+    0.38,
+    0.0,
+    0.0,
+    0.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Result_B2.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 13,
+   "total_ms": 540,
+   "eff_fps": 24.07,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 4,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 5,
+     "start": 11,
+     "end": 12,
+     "dur_ms": 80,
+     "t_start_ms": 460
+    }
+   ],
+   "key_diffs": [
+    15.11,
+    16.91,
+    13.38,
+    13.09,
+    8.68
+   ],
+   "loop_mad_first_last_frame": 15.244,
+   "loop_mad_lastkey_firstkey": 15.24,
+   "consec_mad": [
+    0.0,
+    15.11,
+    0.0,
+    16.91,
+    0.0,
+    13.38,
+    0.0,
+    0.0,
+    13.09,
+    0.0,
+    8.68,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Result_C.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 23,
+   "total_ms": 960,
+   "eff_fps": 23.96,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 14,
+     "end": 16,
+     "dur_ms": 130,
+     "t_start_ms": 580
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 19,
+     "dur_ms": 120,
+     "t_start_ms": 710
+    },
+    {
+     "key": 7,
+     "start": 20,
+     "end": 22,
+     "dur_ms": 130,
+     "t_start_ms": 830
+    }
+   ],
+   "key_diffs": [
+    27.79,
+    25.11,
+    26.14,
+    46.01,
+    27.88,
+    25.18,
+    27.08
+   ],
+   "loop_mad_first_last_frame": 46.179,
+   "loop_mad_lastkey_firstkey": 46.18,
+   "consec_mad": [
+    0.0,
+    27.79,
+    0.0,
+    0.0,
+    25.11,
+    0.0,
+    0.0,
+    26.14,
+    0.0,
+    0.0,
+    46.01,
+    0.0,
+    0.0,
+    27.88,
+    0.0,
+    0.0,
+    25.18,
+    0.0,
+    0.0,
+    27.08,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Result_C1.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 4,
+   "total_ms": 180,
+   "eff_fps": 22.22,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 0,
+     "dur_ms": 40,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 1,
+     "end": 1,
+     "dur_ms": 40,
+     "t_start_ms": 40
+    },
+    {
+     "key": 2,
+     "start": 2,
+     "end": 2,
+     "dur_ms": 50,
+     "t_start_ms": 80
+    },
+    {
+     "key": 3,
+     "start": 3,
+     "end": 3,
+     "dur_ms": 50,
+     "t_start_ms": 130
+    }
+   ],
+   "key_diffs": [
+    0.13,
+    0.1,
+    0.13
+   ],
+   "loop_mad_first_last_frame": 0.123,
+   "loop_mad_lastkey_firstkey": 0.12,
+   "consec_mad": [
+    0.13,
+    0.1,
+    0.13
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Shuffle_A.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 18,
+   "total_ms": 750,
+   "eff_fps": 24.0,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 0,
+     "dur_ms": 40,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 1,
+     "end": 2,
+     "dur_ms": 90,
+     "t_start_ms": 40
+    },
+    {
+     "key": 2,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 4,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 5,
+     "start": 11,
+     "end": 11,
+     "dur_ms": 40,
+     "t_start_ms": 460
+    },
+    {
+     "key": 6,
+     "start": 12,
+     "end": 13,
+     "dur_ms": 80,
+     "t_start_ms": 500
+    },
+    {
+     "key": 7,
+     "start": 14,
+     "end": 17,
+     "dur_ms": 170,
+     "t_start_ms": 580
+    }
+   ],
+   "key_diffs": [
+    1.77,
+    3.15,
+    1.93,
+    1.8,
+    1.66,
+    4.58,
+    1.26
+   ],
+   "loop_mad_first_last_frame": 3.757,
+   "loop_mad_lastkey_firstkey": 3.76,
+   "consec_mad": [
+    1.77,
+    0.0,
+    3.15,
+    0.0,
+    0.0,
+    1.93,
+    0.0,
+    0.0,
+    1.8,
+    0.0,
+    1.66,
+    4.58,
+    0.0,
+    1.26,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Shuffle_B.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 23,
+   "total_ms": 960,
+   "eff_fps": 23.96,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 0,
+     "dur_ms": 40,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 1,
+     "end": 2,
+     "dur_ms": 90,
+     "t_start_ms": 40
+    },
+    {
+     "key": 2,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 3,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 4,
+     "start": 9,
+     "end": 10,
+     "dur_ms": 80,
+     "t_start_ms": 380
+    },
+    {
+     "key": 5,
+     "start": 11,
+     "end": 11,
+     "dur_ms": 40,
+     "t_start_ms": 460
+    },
+    {
+     "key": 6,
+     "start": 12,
+     "end": 13,
+     "dur_ms": 80,
+     "t_start_ms": 500
+    },
+    {
+     "key": 7,
+     "start": 14,
+     "end": 22,
+     "dur_ms": 380,
+     "t_start_ms": 580
+    }
+   ],
+   "key_diffs": [
+    1.77,
+    3.15,
+    1.93,
+    1.8,
+    1.66,
+    4.58,
+    1.26
+   ],
+   "loop_mad_first_last_frame": 3.752,
+   "loop_mad_lastkey_firstkey": 3.75,
+   "consec_mad": [
+    1.77,
+    0.0,
+    3.15,
+    0.0,
+    0.0,
+    1.93,
+    0.0,
+    0.0,
+    1.8,
+    0.0,
+    1.66,
+    4.58,
+    0.0,
+    1.26,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A01.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.42,
+    3.74,
+    3.74,
+    3.42,
+    3.64
+   ],
+   "loop_mad_first_last_frame": 3.64,
+   "loop_mad_lastkey_firstkey": 3.64,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.42,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.74,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.74,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.42,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A02.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.33,
+    3.64,
+    3.64,
+    3.33,
+    3.67
+   ],
+   "loop_mad_first_last_frame": 3.673,
+   "loop_mad_lastkey_firstkey": 3.67,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.33,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.33,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A03.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.39,
+    3.64,
+    3.64,
+    3.39,
+    3.73
+   ],
+   "loop_mad_first_last_frame": 3.726,
+   "loop_mad_lastkey_firstkey": 3.73,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.39,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.39,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.73,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A04.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.36,
+    3.69,
+    3.69,
+    3.36,
+    3.73
+   ],
+   "loop_mad_first_last_frame": 3.733,
+   "loop_mad_lastkey_firstkey": 3.73,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.69,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.69,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.73,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A05.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.35,
+    3.59,
+    3.59,
+    3.35,
+    3.66
+   ],
+   "loop_mad_first_last_frame": 3.665,
+   "loop_mad_lastkey_firstkey": 3.66,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.35,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.59,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.59,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.35,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.66,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A06.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.28,
+    3.66,
+    3.66,
+    3.28,
+    3.7
+   ],
+   "loop_mad_first_last_frame": 3.695,
+   "loop_mad_lastkey_firstkey": 3.7,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.28,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.66,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.66,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.28,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.7,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A07.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.51,
+    3.82,
+    3.82,
+    3.51,
+    3.76
+   ],
+   "loop_mad_first_last_frame": 3.758,
+   "loop_mad_lastkey_firstkey": 3.76,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.51,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.82,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.82,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.51,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.76,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A08.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.36,
+    3.67,
+    3.67,
+    3.36,
+    3.67
+   ],
+   "loop_mad_first_last_frame": 3.666,
+   "loop_mad_lastkey_firstkey": 3.67,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A09.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.38,
+    3.73,
+    3.73,
+    3.38,
+    3.67
+   ],
+   "loop_mad_first_last_frame": 3.669,
+   "loop_mad_lastkey_firstkey": 3.67,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.38,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.73,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.73,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.38,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A10.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.36,
+    3.56,
+    3.56,
+    3.36,
+    3.67
+   ],
+   "loop_mad_first_last_frame": 3.672,
+   "loop_mad_lastkey_firstkey": 3.67,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.56,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.56,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A11.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.41,
+    3.75,
+    3.75,
+    3.41,
+    3.72
+   ],
+   "loop_mad_first_last_frame": 3.715,
+   "loop_mad_lastkey_firstkey": 3.72,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.41,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.41,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.72,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A12.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.36,
+    3.6,
+    3.6,
+    3.36,
+    3.58
+   ],
+   "loop_mad_first_last_frame": 3.577,
+   "loop_mad_lastkey_firstkey": 3.58,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.36,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.58,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A13.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.33,
+    3.58,
+    3.58,
+    3.33,
+    3.67
+   ],
+   "loop_mad_first_last_frame": 3.672,
+   "loop_mad_lastkey_firstkey": 3.67,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.33,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.58,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.58,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.33,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.67,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A14.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.39,
+    3.66,
+    3.66,
+    3.39,
+    3.59
+   ],
+   "loop_mad_first_last_frame": 3.593,
+   "loop_mad_lastkey_firstkey": 3.59,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.39,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.66,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.66,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.39,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.59,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A15.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 47,
+     "dur_ms": 330,
+     "t_start_ms": 1670
+    }
+   ],
+   "key_diffs": [
+    3.37,
+    3.64,
+    3.64,
+    3.37,
+    3.63
+   ],
+   "loop_mad_first_last_frame": 3.628,
+   "loop_mad_lastkey_firstkey": 3.63,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.37,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.37,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.63,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_A_Blink.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 48,
+   "total_ms": 2000,
+   "eff_fps": 24.0,
+   "n_keys": 9,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 7,
+     "dur_ms": 330,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 8,
+     "end": 15,
+     "dur_ms": 340,
+     "t_start_ms": 330
+    },
+    {
+     "key": 2,
+     "start": 16,
+     "end": 23,
+     "dur_ms": 330,
+     "t_start_ms": 670
+    },
+    {
+     "key": 3,
+     "start": 24,
+     "end": 31,
+     "dur_ms": 330,
+     "t_start_ms": 1000
+    },
+    {
+     "key": 4,
+     "start": 32,
+     "end": 39,
+     "dur_ms": 340,
+     "t_start_ms": 1330
+    },
+    {
+     "key": 5,
+     "start": 40,
+     "end": 41,
+     "dur_ms": 80,
+     "t_start_ms": 1670
+    },
+    {
+     "key": 6,
+     "start": 42,
+     "end": 43,
+     "dur_ms": 80,
+     "t_start_ms": 1750
+    },
+    {
+     "key": 7,
+     "start": 44,
+     "end": 45,
+     "dur_ms": 90,
+     "t_start_ms": 1830
+    },
+    {
+     "key": 8,
+     "start": 46,
+     "end": 47,
+     "dur_ms": 80,
+     "t_start_ms": 1920
+    }
+   ],
+   "key_diffs": [
+    3.42,
+    3.74,
+    3.74,
+    3.42,
+    3.64,
+    0.61,
+    0.79,
+    0.79
+   ],
+   "loop_mad_first_last_frame": 4.124,
+   "loop_mad_lastkey_firstkey": 4.12,
+   "consec_mad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.42,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.74,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.74,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.42,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.64,
+    0.0,
+    0.61,
+    0.0,
+    0.79,
+    0.0,
+    0.79,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_B01.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    }
+   ],
+   "key_diffs": [
+    12.6,
+    8.62,
+    10.38,
+    15.21,
+    12.5,
+    8.64,
+    10.51
+   ],
+   "loop_mad_first_last_frame": 15.177,
+   "loop_mad_lastkey_firstkey": 15.18,
+   "consec_mad": [
+    0.0,
+    0.0,
+    12.6,
+    0.0,
+    0.0,
+    8.62,
+    0.0,
+    0.0,
+    10.38,
+    0.0,
+    0.0,
+    15.21,
+    0.0,
+    0.0,
+    12.5,
+    0.0,
+    0.0,
+    8.64,
+    0.0,
+    0.0,
+    10.51,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_B02.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 12,
+   "total_ms": 500,
+   "eff_fps": 24.0,
+   "n_keys": 6,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 0,
+     "dur_ms": 40,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 1,
+     "end": 1,
+     "dur_ms": 40,
+     "t_start_ms": 40
+    },
+    {
+     "key": 2,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 3,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    },
+    {
+     "key": 4,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 5,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    }
+   ],
+   "key_diffs": [
+    16.35,
+    11.96,
+    26.72,
+    15.98,
+    10.23
+   ],
+   "loop_mad_first_last_frame": 26.863,
+   "loop_mad_lastkey_firstkey": 26.86,
+   "consec_mad": [
+    16.35,
+    11.96,
+    0.0,
+    26.72,
+    0.0,
+    15.98,
+    0.0,
+    0.0,
+    10.23,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_C01.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 6,
+   "total_ms": 250,
+   "eff_fps": 24.0,
+   "n_keys": 3,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    }
+   ],
+   "key_diffs": [
+    2.77,
+    2.55
+   ],
+   "loop_mad_first_last_frame": 3.45,
+   "loop_mad_lastkey_firstkey": 3.45,
+   "consec_mad": [
+    0.0,
+    2.77,
+    0.0,
+    2.55,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_C02.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 6,
+   "total_ms": 250,
+   "eff_fps": 24.0,
+   "n_keys": 3,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    }
+   ],
+   "key_diffs": [
+    4.32,
+    3.97
+   ],
+   "loop_mad_first_last_frame": 5.797,
+   "loop_mad_lastkey_firstkey": 5.8,
+   "consec_mad": [
+    0.0,
+    4.32,
+    0.0,
+    3.97,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_C03.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 6,
+   "total_ms": 250,
+   "eff_fps": 24.0,
+   "n_keys": 3,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 3,
+     "dur_ms": 90,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 4,
+     "end": 5,
+     "dur_ms": 80,
+     "t_start_ms": 170
+    }
+   ],
+   "key_diffs": [
+    3.11,
+    3.43
+   ],
+   "loop_mad_first_last_frame": 3.327,
+   "loop_mad_lastkey_firstkey": 3.33,
+   "consec_mad": [
+    0.0,
+    3.11,
+    0.0,
+    3.43,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_C05.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 17,
+     "dur_ms": 120,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 18,
+     "end": 20,
+     "dur_ms": 130,
+     "t_start_ms": 750
+    },
+    {
+     "key": 7,
+     "start": 21,
+     "end": 23,
+     "dur_ms": 120,
+     "t_start_ms": 880
+    }
+   ],
+   "key_diffs": [
+    6.12,
+    5.09,
+    6.28,
+    22.99,
+    15.11,
+    9.33,
+    9.85
+   ],
+   "loop_mad_first_last_frame": 24.818,
+   "loop_mad_lastkey_firstkey": 24.82,
+   "consec_mad": [
+    0.0,
+    0.0,
+    6.12,
+    0.0,
+    0.0,
+    5.09,
+    0.0,
+    0.0,
+    6.28,
+    0.0,
+    0.0,
+    22.99,
+    0.0,
+    0.0,
+    15.11,
+    0.0,
+    0.0,
+    9.33,
+    0.0,
+    0.0,
+    9.85,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_C06.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 19,
+   "total_ms": 790,
+   "eff_fps": 24.05,
+   "n_keys": 7,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 1,
+     "dur_ms": 80,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 2,
+     "end": 4,
+     "dur_ms": 130,
+     "t_start_ms": 80
+    },
+    {
+     "key": 2,
+     "start": 5,
+     "end": 7,
+     "dur_ms": 120,
+     "t_start_ms": 210
+    },
+    {
+     "key": 3,
+     "start": 8,
+     "end": 10,
+     "dur_ms": 130,
+     "t_start_ms": 330
+    },
+    {
+     "key": 4,
+     "start": 11,
+     "end": 13,
+     "dur_ms": 120,
+     "t_start_ms": 460
+    },
+    {
+     "key": 5,
+     "start": 14,
+     "end": 16,
+     "dur_ms": 130,
+     "t_start_ms": 580
+    },
+    {
+     "key": 6,
+     "start": 17,
+     "end": 18,
+     "dur_ms": 80,
+     "t_start_ms": 710
+    }
+   ],
+   "key_diffs": [
+    3.82,
+    3.85,
+    3.29,
+    8.13,
+    2.88,
+    2.98
+   ],
+   "loop_mad_first_last_frame": 8.153,
+   "loop_mad_lastkey_firstkey": 8.15,
+   "consec_mad": [
+    0.0,
+    3.82,
+    0.0,
+    0.0,
+    3.85,
+    0.0,
+    0.0,
+    3.29,
+    0.0,
+    0.0,
+    8.13,
+    0.0,
+    0.0,
+    2.88,
+    0.0,
+    0.0,
+    2.98,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Standby_C07.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 24,
+   "total_ms": 1000,
+   "eff_fps": 24.0,
+   "n_keys": 8,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 6,
+     "dur_ms": 160,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 7,
+     "end": 9,
+     "dur_ms": 130,
+     "t_start_ms": 290
+    },
+    {
+     "key": 3,
+     "start": 10,
+     "end": 11,
+     "dur_ms": 80,
+     "t_start_ms": 420
+    },
+    {
+     "key": 4,
+     "start": 12,
+     "end": 14,
+     "dur_ms": 130,
+     "t_start_ms": 500
+    },
+    {
+     "key": 5,
+     "start": 15,
+     "end": 18,
+     "dur_ms": 160,
+     "t_start_ms": 630
+    },
+    {
+     "key": 6,
+     "start": 19,
+     "end": 21,
+     "dur_ms": 130,
+     "t_start_ms": 790
+    },
+    {
+     "key": 7,
+     "start": 22,
+     "end": 23,
+     "dur_ms": 80,
+     "t_start_ms": 920
+    }
+   ],
+   "key_diffs": [
+    8.31,
+    6.16,
+    9.76,
+    14.1,
+    7.06,
+    5.56,
+    11.31
+   ],
+   "loop_mad_first_last_frame": 12.755,
+   "loop_mad_lastkey_firstkey": 12.76,
+   "consec_mad": [
+    0.0,
+    0.0,
+    8.31,
+    0.0,
+    0.0,
+    0.0,
+    6.16,
+    0.0,
+    0.0,
+    9.76,
+    0.0,
+    14.1,
+    0.0,
+    0.0,
+    7.06,
+    0.0,
+    0.0,
+    0.0,
+    5.56,
+    0.0,
+    0.0,
+    11.31,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  },
+  {
+   "file": "FemmeSoule_Victory_B.gif",
+   "size": [
+    1280,
+    720
+   ],
+   "n_frames": 12,
+   "total_ms": 500,
+   "eff_fps": 24.0,
+   "n_keys": 4,
+   "keys": [
+    {
+     "key": 0,
+     "start": 0,
+     "end": 2,
+     "dur_ms": 130,
+     "t_start_ms": 0
+    },
+    {
+     "key": 1,
+     "start": 3,
+     "end": 5,
+     "dur_ms": 120,
+     "t_start_ms": 130
+    },
+    {
+     "key": 2,
+     "start": 6,
+     "end": 8,
+     "dur_ms": 130,
+     "t_start_ms": 250
+    },
+    {
+     "key": 3,
+     "start": 9,
+     "end": 11,
+     "dur_ms": 120,
+     "t_start_ms": 380
+    }
+   ],
+   "key_diffs": [
+    16.1,
+    20.56,
+    15.09
+   ],
+   "loop_mad_first_last_frame": 19.816,
+   "loop_mad_lastkey_firstkey": 19.82,
+   "consec_mad": [
+    0.0,
+    0.0,
+    16.1,
+    0.0,
+    0.0,
+    20.56,
+    0.0,
+    0.0,
+    15.09,
+    0.0,
+    0.0
+   ],
+   "has_transparency": false,
+   "loop_flag": 0
+  }
+ ]
+}

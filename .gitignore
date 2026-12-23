@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+app/node_modules/
+__pycache__/
+*.pyc
+
+# Runtime user data & encrypted secrets
+app/.userdata/
+app/.userdata-*/
+app/.userdata*/
+
+# Build & packaged outputs
+release/
+backup/
+
+# Commercial game assets & generated asset packs (Copyright Alliance Arts — BYO Assets via tools/pipeline/)
+export/
+app/assets/video/
+app/assets/voice/
+app/assets/mask/
+app/assets/mouth/
+app/assets/clips.json
+app/assets/voices.json
+app/assets/drinks.json
+app/assets/music.json
+app/assets/music/
+app/assets/m3/
+app/assets/ui/
+app/assets/ui3/
+app/assets/ui4/
+app/assets/ui6/
+app/assets/se/
+app/assets/thumbs/
+app/assets/chibi/*.webm
+app/assets/chibi/mask_*.json
+
+# Raw research rips & previews
+docs/images/
+research/lore/pdf_pages/
+research/assets/contactsheets/
+research/assets/preview/
+research/_scratch/
+research/tech/_lab/
+research/tech/prototype/
+
+# Third-party unpacker binaries, dumps & temp workspaces
+tools/tmp/
+tools/tmp*/
+tools/dnhome/
+tools/binka/
+tools/binkac/
+tools/dotnet/
+tools/extractor/
+tools/ffm/
+tools/FModel/
+tools/FModelExtract/
+tools/pack/
+tools/repak/
+tools/UExporter/
+tools/vgm/
+tools/vgm2/
+tools/wbdump/
+tools/*.zip
+tools/*.usmap
+tools/api_dump.txt
+tools/types.txt
+tools/dotnet-install.ps1
+
+# Local scratch & reverse-engineering notes in root
+/*.wav
+/*.mp3
+/*.mp4
+/pak_*.txt
+/utoc_*.txt
+/count_sig.js
+/mp4_check.js
+/mp4_size.js
+/probe_pak.js
+/sig_context.js
+/strings_range.js
+/tail_strings.js
+/交接_*.md
+/导出完成报告_*.md
+/问题简报_*.md
+*.log
+
+# Keep README showcase screenshots tracked
+!docs/showcase/
+!docs/showcase/*.png

@@ -1,0 +1,158 @@
+:root {
+  /* —— 炭黑层级（取自 DialogueBox 烟雾纹 + 原作服装黑灰） —— */
+  --fs-void:      #0c0a0e;   /* 最底层/外描边 */
+  --fs-ink:       #151217;   /* 面板底 */
+  --fs-char-1:    #1e1a21;   /* 卡片 L1 */
+  --fs-char-2:    #29242c;   /* 浮起 L2 / 输入框 */
+  --fs-char-3:    #36303a;   /* hover 面 */
+  --fs-iron:      #4d4651;   /* 铁艺描边 */
+  --fs-iron-hi:   #8e8692;   /* 铁艺高光 / 禁用文字 */
+  --fs-ash:       #a39ca5;   /* 官方灰按钮 Normal / 次级文字 */
+  --fs-edge:      #d8d3d8;   /* 撕边纸外沿浅灰细线 */
+
+  /* —— 文字 —— */
+  --fs-bone:      #efe9ed;   /* 正文（对 --fs-ink 对比 15.2:1） */
+  --fs-dim:       #b5aab6;   /* 次级（对 --fs-ink 8.3:1） */
+  --fs-faint:     #857b88;   /* 三级/占位（对 --fs-ink 4.6:1，仅用于 ≥12px） */
+  --fs-paper:     #fff4f7;   /* 浅底上的纸白 */
+
+  /* —— 粉/红（头发 → 胶带 → 官方按钮） —— */
+  --fs-rose:      #f5b3c6;   /* 头发浅粉：主强调文字、图标 */
+  --fs-rose-deep: #e07796;   /* 头发阴影：描边强调、进度 */
+  --fs-magenta:   #ee3a8c;   /* Fam_Obi 胶带：选中/名签（面积≤8%） */
+  --fs-crimson:   #ea0b55;   /* AcceptButton Hovered：主按钮 hover/危险确认 */
+  --fs-crimson-2: #c9074a;   /* 主按钮常态 */
+  --fs-wine:      #6e0e36;   /* 主按钮底影 / 选中底 */
+  --fs-blood:     #b3123d;   /* 错误 */
+
+  /* —— 场景光（p45） —— */
+  --fs-violet:    #2a1838;   /* 酒馆紫黑环境色 */
+  --fs-neon:      #ff52d4;   /* 酒柜霓虹：只用于辉光 glow，不填色 */
+  --fs-lantern:   #ff8a57;   /* 壁灯暖橙：警告/等待用户 */
+  --fs-soul:      #fff0f6;   /* 灵魂光核心 */
+
+  /* —— 语义 —— */
+  --fs-ok:        #9fd8b6;   /* 已连接（低饱和薄荷，唯一的冷色例外） */
+  --fs-warn:      var(--fs-lantern);
+  --fs-err:       var(--fs-blood);
+  --fs-focus-ring: var(--fs-rose);
+
+  /* —— 供应商识别色（仅 6px 圆点/微标使用） —— */
+  --fs-p-codex:    #e9e4ea;
+  --fs-p-deepseek: #7d8fdc;
+  --fs-p-gemini:   #b892ff;
+  --fs-p-local:    var(--fs-rose);
+}
+
+:root {
+  --ff-ui:      "Microsoft YaHei UI", "Segoe UI", sans-serif;
+  --ff-display: "FS Blackletter", Georgia, "Times New Roman", serif;  /* 拉丁展示字，P2 才本地化字体 */
+  --ff-num:     "Bahnschrift SemiCondensed", "Bahnschrift", "Segoe UI", sans-serif; /* Win 自带，计时/额度 */
+
+  --fz-10: 10px; --fz-11: 11px; --fz-12: 12px; --fz-13: 13px;
+  --fz-14: 14px; --fz-16: 16px; --fz-20: 20px; --fz-28: 28px;
+  --lh-tight: 1.25; --lh-ui: 1.5; --lh-read: 1.7;
+  --ls-cjk-title: .18em;   /* 中文小标题字距 */
+  --ls-latin:     .02em;
+}
+
+:root {
+  --r-0: 2px; --r-1: 4px; --r-2: 6px; --r-panel: 10px;
+  --cut: 7px;                         /* 切角尺寸 */
+  --line: 1px solid var(--fs-iron);
+  --hair: inset 0 0 0 1px rgba(245,179,198,.10);       /* 内衬粉色细线 */
+  --inlay: inset 0 0 0 2px var(--fs-void), inset 0 0 0 3px rgba(245,179,198,.08); /* 双层内衬 */
+  --sh-1: 0 1px 0 rgba(255,255,255,.03), 0 4px 12px rgba(6,2,8,.45);
+  --sh-2: 0 10px 28px rgba(6,2,8,.6);
+  --glow-neon: 0 0 10px rgba(255,82,212,.35);
+}
+/* 哥特切角：左上 + 右下切角（呼应 #talk 原来的 4px/13px 不对称圆角，改成锐利切角） */
+.notch { clip-path: polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut)); }
+/* 十字缝线分割线（衣服上的 +—+—+） */
+.seam { height: 7px; background:
+  linear-gradient(var(--fs-iron),var(--fs-iron)) center/100% 1px no-repeat,
+  repeating-linear-gradient(90deg, transparent 0 14px, var(--fs-iron-hi) 14px 15px, transparent 15px 28px) center/100% 7px no-repeat; opacity:.7; }
+
+:root {
+  --ease-out:    cubic-bezier(.22, 1, .36, 1);     /* quint-out：进入、位移 */
+  --ease-in:     cubic-bezier(.55, 0, 1, .45);     /* 退出 */
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);  /* 轻微回弹：弹出、缩放 */
+  --ease-snap:   cubic-bezier(.5, -0.4, .3, 1.4);  /* 棘轮/开关：先回拉再到位 */
+  --t-1: 90ms;  --t-2: 140ms; --t-3: 220ms; --t-4: 320ms; --t-5: 480ms;
+}
+.reduced *, .reduced *::before, .reduced *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+@media (prefers-reduced-motion: reduce) { :root { --t-1:1ms; --t-2:1ms; --t-3:1ms; --t-4:1ms; --t-5:1ms; } }
+
+.soulcross { --s:28px; --T:1.5s; --r:calc(var(--s) * .62); --ry:calc(var(--s) * .2);
+  --core: var(--fs-rose); --halo: var(--fs-neon);
+  position:relative; display:inline-block; width:var(--s); height:var(--s); flex-shrink:0; pointer-events:none;
+  opacity:0; scale:.6; transition: opacity 200ms var(--ease-out), scale 260ms var(--ease-spring); }
+.soulcross:not([data-state=idle]) { opacity:1; scale:1; }
+
+/* 十字星：竖长横短的十字架形四芒星 */
+.sc-star { position:absolute; inset:0; z-index:2;
+  clip-path: polygon(50% 0, 57% 40%, 86% 50%, 57% 60%, 50% 100%, 43% 60%, 14% 50%, 43% 40%);
+  background: radial-gradient(circle, var(--fs-soul) 0 14%, var(--core) 38%, var(--fs-magenta) 78%);
+  filter: drop-shadow(0 0 calc(var(--s) * .12) var(--halo));
+  animation: scBreathe 1.8s ease-in-out infinite; }
+@keyframes scBreathe { 50% { scale:.84; opacity:.85; } }
+
+/* 灵魂微光：外层 b 管 X 位移 + 前后层级；内层 u 管 Y 位移 + 景深缩放 */
+.soulcross b { --d: calc(var(--T) * var(--k) / -3);   /* 3 缕微光等相位分布，T 变化时自动重算 */
+  position:absolute; left:50%; top:50%; width:0; height:0;
+  animation: scX calc(var(--T) / 2) ease-in-out infinite alternate, scZ var(--T) linear infinite;
+  animation-delay: var(--d), var(--d); }
+.soulcross u { position:absolute; width:calc(var(--s) * .2); height:calc(var(--s) * .2); margin:calc(var(--s) * -.1) 0 0 calc(var(--s) * -.1);
+  border-radius:50%; background: radial-gradient(circle at 40% 38%, var(--fs-soul), var(--core) 45%, transparent 72%);
+  box-shadow: 0 0 calc(var(--s) * .18) var(--halo);
+  animation: scY calc(var(--T) / 2) ease-in-out infinite alternate;
+  animation-delay: calc(var(--d) - var(--T) / 4); }
+@keyframes scX { from { translate: calc(var(--r) * -1) 0; } to { translate: var(--r) 0; } }
+@keyframes scY { from { translate: 0 calc(var(--ry) * -1); scale:.5; opacity:.4; } to { translate: 0 var(--ry); scale:1; opacity:1; } }
+@keyframes scZ { 0%, 49.99% { z-index:3; } 50%, 100% { z-index:1; } }
+
+/* —— 状态 —— */
+/* thinking：等待首 token / 请求中 —— 默认配置 */
+.soulcross[data-state=thinking] { --T:1.5s; }
+
+/* streaming：输出中 —— 轨道加快、星芒随 token 闪烁
+   JS 每收到一个 chunk：el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick');（节流到 ≥120ms 一次） */
+.soulcross[data-state=streaming] { --T:.9s; }
+.soulcross[data-state=streaming].tick .sc-star { animation: scFlare 180ms var(--ease-out); }
+@keyframes scFlare { 40% { scale:1.25; filter: drop-shadow(0 0 calc(var(--s) * .3) var(--halo)); } }
+
+/* working：在调用工具 / CLI 执行中 —— 十字以 45° 棘轮步进，像钟摆在拨动 */
+.soulcross[data-state=working] { --T:2.2s; }
+.soulcross[data-state=working] .sc-star { animation: scRatchet 1.6s var(--ease-snap) infinite; }
+@keyframes scRatchet { 0%{rotate:0} 15%,25%{rotate:45deg} 40%,50%{rotate:90deg} 65%,75%{rotate:135deg} 90%,100%{rotate:180deg} }
+
+/* waiting：需要用户确认 —— 壁灯暖橙、微光定格、轻轻上下浮动 */
+.soulcross[data-state=waiting] { --core: var(--fs-lantern); --halo: #ff9b6b; }
+.soulcross[data-state=waiting] b, .soulcross[data-state=waiting] u { animation-play-state: paused; }
+.soulcross[data-state=waiting] .sc-star { animation: scBob 1.2s ease-in-out infinite; }
+@keyframes scBob { 50% { translate: 0 calc(var(--s) * -.08); } }
+
+/* done：完成 —— 一次性爆闪，微光向外飞散，700ms 后 JS 切回 idle */
+.soulcross[data-state=done] .sc-star { animation: scDone 700ms var(--ease-out) forwards; }
+.soulcross[data-state=done] u { animation: scScatter 600ms var(--ease-out) forwards; }
+.soulcross[data-state=done]::after { content:""; position:absolute; inset:0; border-radius:50%; border:1px solid var(--fs-rose);
+  animation: scRing 600ms var(--ease-out) forwards; }
+@keyframes scDone { 30% { scale:1.5; rotate:45deg; } 100% { scale:0; rotate:90deg; opacity:0; } }
+@keyframes scScatter { to { scale:1.6; opacity:0; translate: 0 calc(var(--s) * -.5); } }
+@keyframes scRing { from { scale:.4; opacity:1; } to { scale:2.2; opacity:0; } }
+
+/* error：失败 —— 变成血红色，横向抖两下，微光坠落；保留暗红静态星 3s 后 idle */
+.soulcross[data-state=error] { --core: var(--fs-blood); --halo: rgba(179,18,61,.6); }
+.soulcross[data-state=error] .sc-star { animation: scShake 360ms linear 2; }
+.soulcross[data-state=error] u { animation: scFall 500ms var(--ease-in) forwards; }
+@keyframes scShake { 25% { translate: -2px 0; } 75% { translate: 2px 0; } }
+@keyframes scFall { to { translate: 0 var(--s); opacity:0; } }
+
+.reduced .soulcross b, .reduced .soulcross u { display:none; }   /* 减少动态：只保留静态彩色星 */
+:focus-visible { outline:2px solid var(--fs-focus-ring); outline-offset:1px; }
+.soulcross[data-state=idle] * { animation:none; }
+.reduced .soulcross *, .reduced .soulcross::after { animation:none!important; }
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition-duration:1ms!important; }
+  .soulcross b { display:none; }
+}

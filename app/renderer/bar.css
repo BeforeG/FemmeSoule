@@ -1,0 +1,85 @@
+.counter {padding:10px 14px 8px}
+#sign {position:relative;isolation:isolate;height:84px;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:8px 12px;-webkit-app-region:drag;
+  background:linear-gradient(95deg,#221a24 0%,#2a1c28 40%,#231820)}
+#sign::before {content:"";position:absolute;inset:0 0 0 40%;z-index:-1;background:linear-gradient(90deg,#2a1c28 0%,#22162233 63%),linear-gradient(0deg,#100a14d9,transparent 56%),var(--cover) right 30%/cover;
+  clip-path:polygon(15% 0,100% 0,100% 100%,0 100%);mask-image:linear-gradient(90deg,transparent,#000 43%)}
+#sign::after {content:"";position:absolute;bottom:0;left:0;right:0;height:5px;background:linear-gradient(var(--fs-iron),var(--fs-iron)) center/100% 1px no-repeat,repeating-linear-gradient(90deg,transparent 0 14px,#8e869277 14px 15px,transparent 15px 28px)}
+.signName {font-size:18px;font-weight:600;letter-spacing:.12em;display:flex;align-items:center;gap:10px}
+#presence {font-size:12px;letter-spacing:.02em;color:var(--fs-dim);font-weight:400;text-shadow:0 1px 3px #090609}
+#presence::before {content:"";display:inline-block;width:18px;vertical-align:middle;margin-right:7px;border-bottom:1px solid var(--fs-iron-hi)}
+.modelStrip,#otherModels,#otherModels span {display:flex;align-items:center;gap:9px}
+#choose {gap:0}
+#choose .quota {padding-right:21px}
+#choose svg {margin-left:-19px;color:var(--fs-rose)}
+#otherModels {gap:8px;margin-left:6px;padding:2px 7px;border-radius:var(--r-0);background:rgba(12,10,14,.58);font:12px var(--ff-num);color:var(--fs-bone);text-shadow:0 1px 3px #100613}
+.counter .card {margin-top:10px;padding:10px 15px}
+.counter .card h3 {height:18px;margin-bottom:7px}
+.focusTools {gap:13px}
+.focusFields {display:grid;flex:1;gap:5px}
+#dial {flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  background:conic-gradient(var(--fs-rose-deep) var(--value),var(--fs-iron) 0);box-shadow:0 0 0 3px var(--fs-void)}
+#clock {width:50px;height:50px;display:grid;place-items:center;border-radius:50%;background:var(--fs-ink);font:600 15px var(--ff-num);font-variant-numeric:tabular-nums}
+#presets {gap:5px}
+#presets button {flex:1;padding:0 5px;min-width:36px;font:600 13px var(--ff-num)}
+#custom {letter-spacing:1px}
+#task,#newNote,.noteEdit {height:31px;flex:1}
+#start {padding:0 10px;min-width:80px;height:34px}
+#stop {font-size:12px;height:28px}
+#focus.running {border-color:var(--fs-rose-deep);animation:breathe 3s ease-in-out infinite}
+@keyframes breathe {50% {box-shadow:0 0 10px #ee3a8c36}}
+#moreNotes {height:28px;gap:3px}
+#moreNotes:hover,.timed,#addNote {color:var(--fs-rose)}
+#moreNotes[aria-expanded=true] svg {rotate:180deg}
+#jot {gap:3px}
+#schedule.timed {width:auto;font-size:12px;padding:0 4px}
+#noteList {margin-top:4px;max-height:84px;overflow:hidden;transition:max-height 260ms var(--ease-out)}
+#noteList.expanded {max-height:224px;overflow-y:auto}
+.noteRow {height:28px;gap:3px;font-size:13px}
+.noteRow .icon,.check {height:28px;width:28px;flex-shrink:0}
+.noteRow .icon {color:var(--fs-iron-hi)}
+.check {margin-left:-5px}
+.noteText {flex:1}
+.noteText time {font-size:12px;color:var(--fs-rose);margin-right:8px;font-variant-numeric:tabular-nums}
+.done .noteText,.done time {text-decoration:line-through;color:var(--fs-faint)}
+.noteEdit {height:26px}
+.emptyNote {padding:9px 2px;color:var(--fs-dim);font-size:12px}
+.today {height:38px;margin-top:4px;font-size:12px;color:var(--fs-dim);gap:4px}
+.today b {font:600 13px var(--ff-num);color:var(--fs-rose)}
+#game {padding:0 7px}
+#miniPlayer {display:flex;align-items:center;gap:5px;flex:0 0 56px;padding:0 14px;background:linear-gradient(110deg,#261d28,#1b161ed9);border-top:var(--line)}
+.disc {flex:none;position:relative;border-radius:50%;width:40px;height:40px;box-shadow:0 0 0 1px var(--fs-iron),var(--sh-1);
+  background:repeating-radial-gradient(#2a252c 0 1px,#0c0a0e 1px 3px);animation:vinyl 8s linear infinite paused}
+.disc::before,.disc::after {content:"";position:absolute;inset:10px;border-radius:50%;background:var(--cover) center/cover}
+.disc::after {inset:18px;background:#120b13}
+.disc.playing {animation-play-state:running}
+@keyframes vinyl {to {rotate:360deg}}
+#songInfo {display:flex;flex-direction:column;align-items:stretch;flex:1;gap:6px;margin:0 8px;text-align:left;font:600 13px var(--ff-num);letter-spacing:.05em;color:var(--fs-bone)}
+#songInfo i {height:2px;background:var(--fs-iron)}
+#songInfo b {display:block;height:100%;background:var(--fs-rose-deep)}
+[data-music=toggle] {color:var(--fs-rose)}
+.playerTools input,.seekLine input {flex:1}
+#trackTime,.tracks small {font:12px var(--ff-num)}
+.tracks {margin-top:8px;border-top:var(--line)}
+.tracks button {width:100%;gap:12px;font-size:13px;padding:0 10px;height:36px;justify-content:flex-start;border-bottom:1px solid var(--fs-char-3)}
+.tracks button[aria-pressed=true] {background:#6e0e3644;box-shadow:inset 2px 0 var(--fs-magenta)}
+.tracks b {font:12px var(--ff-num);color:var(--fs-faint)}
+.tracks small {margin-left:auto}
+#board {flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 4px}
+#board button {perspective:600px;min-height:0}
+#board span {display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform 280ms var(--ease-out)}
+#board [aria-pressed=true] span {transform:rotateY(180deg)}
+#board i,#board img {position:absolute;inset:0;width:100%;height:100%;border:var(--line);backface-visibility:hidden;border-radius:var(--r-1);box-shadow:var(--hair)}
+#board i {background:url(../assets/ui6/coin_back.png) center/60% auto no-repeat,var(--fs-ink)}
+#board img {object-fit:contain;image-rendering:pixelated;padding:6px;transform:rotateY(180deg);background:var(--fs-violet);border-color:var(--fs-rose-deep)}
+#board button:hover i {border-color:var(--fs-rose)}
+@media (max-height:559px) {
+  .counter {padding-top:7px}
+  #sign {height:56px;gap:1px}
+  .signName {font-size:14px}
+  #presence {display:none}
+  #dial,#clock {background:none;box-shadow:none;width:auto;height:auto}
+  #clock {color:var(--fs-rose);font-size:14px}
+  .focusTools {gap:8px}
+  #noteList:not(.expanded) {max-height:56px}
+  .counter .card {margin-top:8px;padding-top:8px;padding-bottom:8px}
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "canvas": [
+    512,
+    512
+  ],
+  "baselineY": 450,
+  "clips": {
+    "CHIBI_IDLE": {
+      "file": "idle.webm",
+      "group": "IDLE",
+      "fps": 24,
+      "frames": 96,
+      "duration": 4,
+      "loop": true,
+      "mask": {
+        "file": "chibi/mask_idle.json",
+        "grid": [
+          64,
+          64
+        ],
+        "frames": 96
+      }
+    },
+    "CHIBI_HAPPY": {
+      "file": "happy.webm",
+      "group": "HAPPY",
+      "fps": 24,
+      "frames": 96,
+      "duration": 4,
+      "loop": true,
+      "mask": {
+        "file": "chibi/mask_happy.json",
+        "grid": [
+          64,
+          64
+        ],
+        "frames": 96
+      }
+    },
+    "CHIBI_WALK": {
+      "file": "walk.webm",
+      "group": "WALK",
+      "fps": 24,
+      "frames": 96,
+      "duration": 4,
+      "loop": true,
+      "mask": {
+        "file": "chibi/mask_walk.json",
+        "grid": [
+          64,
+          64
+        ],
+        "frames": 96
+      }
+    },
+    "CHIBI_DRAG": {
+      "file": "drag.webm",
+      "group": "DRAG",
+      "fps": 24,
+      "frames": 96,
+      "duration": 4,
+      "loop": true,
+      "mask": {
+        "file": "chibi/mask_drag.json",
+        "grid": [
+          64,
+          64
+        ],
+        "frames": 96
+      }
+    },
+    "CHIBI_WORK": {
+      "file": "work.webm",
+      "group": "WORK",
+      "fps": 24,
+      "frames": 96,
+      "duration": 4,
+      "loop": true,
+      "mask": {
+        "file": "chibi/mask_work.json",
+        "grid": [
+          64,
+          64
+        ],
+        "frames": 96
+      }
+    },
+    "CHIBI_SLEEP": {
+      "file": "sleep.webm",
+      "group": "SLEEP",
+      "fps": 24,
+      "frames": 96,
+      "duration": 4,
+      "loop": true,
+      "mask": {
+        "file": "chibi/mask_sleep.json",
+        "grid": [
+          64,
+          64
+        ],
+        "frames": 96
+      }
+    }
+  }
+}
